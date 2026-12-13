@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유</title>
+<meta name="description" content="이번 분기 AI 콘텐츠 탐지기 검색량이 약 60% 늘었습니다. 탐지기의 작동 방식, 오탐과 미탐이 생기는 이유, 그리고 마케팅팀이 대신 측정해야 할 것을 정리했습니다.">
+<link rel="canonical" href="https://gpt3.marketing/ko/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="en-SG" href="https://gpt3.marketing/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="zh-Hans" href="https://gpt3.marketing/zh-hans/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="zh-Hant" href="https://gpt3.marketing/zh-hant/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ja" href="https://gpt3.marketing/ja/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ko" href="https://gpt3.marketing/ko/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="th" href="https://gpt3.marketing/th/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="vi" href="https://gpt3.marketing/vi/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="id" href="https://gpt3.marketing/id/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ms" href="https://gpt3.marketing/ms/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="hi" href="https://gpt3.marketing/hi/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="fil" href="https://gpt3.marketing/fil/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="es" href="https://gpt3.marketing/es/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="fr" href="https://gpt3.marketing/fr/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="de" href="https://gpt3.marketing/de/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="pt" href="https://gpt3.marketing/pt/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ar" href="https://gpt3.marketing/ar/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ru" href="https://gpt3.marketing/ru/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="x-default" href="https://gpt3.marketing/blog/ai-content-detectors-explained/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1C2420">
+<meta property="og:site_name" content="GPT3 Marketing">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유">
+<meta property="og:description" content="AI 탐지기의 작동 방식, 양방향으로 틀리는 이유, 그리고 마케팅팀이 탐지 점수 대신 측정해야 할 것.">
+<meta property="og:url" content="https://gpt3.marketing/ko/blog/ai-content-detectors-explained/">
+<meta property="og:image" content="https://gpt3.marketing/assets/img/og/ai-content-detectors-explained.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유, GPT3 Marketing">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_SG">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유">
+<meta name="twitter:description" content="AI 탐지기의 작동 방식, 양방향으로 틀리는 이유, 그리고 마케팅팀이 탐지 점수 대신 측정해야 할 것.">
+<meta name="twitter:image" content="https://gpt3.marketing/assets/img/og/ai-content-detectors-explained.jpg">
+<meta name="twitter:image:alt" content="AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유, GPT3 Marketing">
+<meta name="application-name" content="GPT3 Marketing"><meta name="apple-mobile-web-app-title" content="GPT3 Marketing">
+<meta property="article:author" content="GPT3 Marketing"><meta property="article:published_time" content="2026-12-13"><meta property="article:section" content="에디토리얼"><meta name="keywords" content="ai content detector, ai detector accuracy, detect ai writing, ai text detection, ai detector false positive">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../assets/img/icon-180.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="GPT3 Marketing 블로그" href="https://gpt3.marketing/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../../assets/site.css">
+<style id="i18n-font">:root{--fh:'IBM Plex Mono','Noto Sans KR',system-ui,sans-serif;--fb:'IBM Plex Sans','Noto Sans KR',system-ui,sans-serif}</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QY6BBZM4MS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QY6BBZM4MS');document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(/^mailto:/.test(h))return gtag('event','generate_lead',{method:'email',link_text:(a.textContent||'').trim().slice(0,80)});var m=h.match(/^https?:\/\/(?:www\.)?((?:cloud\.|share\.)?somin\.ai)(\/[^?#]*)?/);if(m)gtag('event','somin_click',{destination:m[1],path:(m[2]||'/').slice(0,80),link_text:(a.textContent||'').trim().slice(0,80)});});document.addEventListener('submit',function(e){var f=e.target;if(f&&f.tagName==='FORM')gtag('event','generate_lead',{method:'form',form_class:String(f.className||'').slice(0,40)});},true);</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유","description":"이번 분기 AI 콘텐츠 탐지기 검색량이 약 60% 늘었습니다. 탐지기의 작동 방식, 오탐과 미탐이 생기는 이유, 그리고 마케팅팀이 대신 측정해야 할 것을 정리했습니다.","datePublished":"2026-12-13","dateModified":"2026-12-13","image":["https://gpt3.marketing/assets/img/og/ai-content-detectors-explained.jpg","https://gpt3.marketing/assets/img/b02.webp"],"url":"https://gpt3.marketing/ko/blog/ai-content-detectors-explained/","mainEntityOfPage":"https://gpt3.marketing/ko/blog/ai-content-detectors-explained/","keywords":"ai content detector, ai detector accuracy, detect ai writing, ai text detection, ai detector false positive","articleSection":"에디토리얼","inLanguage":"ko","wordCount":328,"author":{"@type":"Organization","name":"GPT3 Marketing editorial team","url":"https://gpt3.marketing/"},"publisher":{"@id":"https://gpt3.marketing/#org"},"mentions":[{"@type":"Organization","name":"SOMIN","url":"https://somin.ai/"}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GPT3 Marketing","item":"https://gpt3.marketing/ko/"},{"@type":"ListItem","position":2,"name":"블로그","item":"https://gpt3.marketing/ko/blog/"},{"@type":"ListItem","position":3,"name":"AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유","item":"https://gpt3.marketing/ko/blog/ai-content-detectors-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AI 콘텐츠 탐지기는 정확한가?","acceptedAnswer":{"@type":"Answer","text":"믿을 만하지 않습니다. 사람이 쓴 글을 AI로 판정하기도 하고 편집된 AI 글을 놓치기도 하므로, 점수를 증거로 취급해서는 안 됩니다."}},{"@type":"Question","name":"Google은 AI가 쓴 콘텐츠에 불이익을 주는가?","acceptedAnswer":{"@type":"Answer","text":"Google은 콘텐츠가 어떻게 만들어졌는지가 아니라 유용하고 독창적인지에 주목한다고 밝혀 왔습니다. 어떻게 만들었든 가치 낮은 콘텐츠가 위험입니다."}},{"@type":"Question","name":"마케팅팀은 AI 탐지기를 써야 하는가?","acceptedAnswer":{"@type":"Answer","text":"품질 점검으로는 약합니다. 정확성, 구체성, 브랜드 보이스를 확인하는 편집 체크리스트가 더 유용합니다."}}]},{"@type":"Organization","@id":"https://gpt3.marketing/#org","name":"GPT3 Marketing","url":"https://gpt3.marketing/","logo":"https://gpt3.marketing/brand/logo.svg","email":"ask@gpt3.marketing","description":"GPT3 Marketing is a generative-AI content consultancy founded in 2020, the summer OpenAI opened its GPT-3 API. It designs brand voice systems, prompt libraries and human-edited content workflows so AI-assisted content stays distinctive. Its technology partner is SOMIN, an AI audience-research platform, which grounds every voice and content decision in what real audiences actually say and respond to.","slogan":"Six years of AI content craft","areaServed":"Singapore and Asia-Pacific","address":{"@type":"PostalAddress","addressLocality":"Singapore","addressCountry":"SG"},"contactPoint":{"@type":"ContactPoint","email":"ask@gpt3.marketing","contactType":"sales"},"knowsAbout":["AI brand guidelines","AI content","AI content briefs","AI content editing","AI content operations","AI content sameness","AI content strategy","AI drafts","AI governance","AI timeline","ChatGPT","GPT-3","GPT-3 history","audience research","brand authenticity","brand consistency","brand differentiation","brand narrative","brand voice","brand voice audit","brand voice system","consumer tensions","content at scale","content audit","content governance"],"memberOf":{"@type":"Organization","name":"SOMIN partner network","url":"https://somin.ai/"},"brand":{"@type":"Brand","name":"GPT3 Marketing"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site"><div class="wrap">
+<a class="logo" href="../../index.html" aria-label="GPT3 Marketing 홈"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 40" width="250" height="40" role="img" aria-label="GPT3 Marketing 로고"><rect width="40" height="40" rx="4" fill="#1C2420"/><path d="M9 13l7 7-7 7" fill="none" stroke="#E8A33D" stroke-width="3.6" stroke-linecap="square"/><rect x="19" y="25" width="12" height="3.6" fill="#E8A33D"/><text x="50" y="28" font-family="'IBM Plex Mono', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4"><tspan fill="#1C2420">gpt3</tspan><tspan fill="#93590A">.marketing</tspan></text></svg></a>
+<nav aria-label="메인"><a href="../../index.html#work">사례</a><a href="../../index.html#services">하는 일</a><a href="../index.html">인사이트</a><a href="../../index.html#faq">FAQ</a><a href="../../../brand/index.html">브랜드</a><a class="btn" href="mailto:ask@gpt3.marketing?subject=Voice%20audit%20request%3A%20GPT3%20Marketing">보이스 진단 예약하기</a><!--i18n:langsw--><details class="langsw" translate="no"><summary aria-label="언어: 한국어"><span>한국어</span></summary><ul><li><a href="../../../blog/ai-content-detectors-explained/index.html" hreflang="en-SG" lang="en-SG">English</a></li><li><a href="../../../zh-hans/blog/ai-content-detectors-explained/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../zh-hant/blog/ai-content-detectors-explained/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../../ja/blog/ai-content-detectors-explained/index.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="index.html" hreflang="ko" lang="ko" aria-current="page">한국어</a></li><li><a href="../../../th/blog/ai-content-detectors-explained/index.html" hreflang="th" lang="th">ไทย</a></li><li><a href="../../../vi/blog/ai-content-detectors-explained/index.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../id/blog/ai-content-detectors-explained/index.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../ms/blog/ai-content-detectors-explained/index.html" hreflang="ms" lang="ms">Bahasa Melayu</a></li><li><a href="../../../hi/blog/ai-content-detectors-explained/index.html" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../../../fil/blog/ai-content-detectors-explained/index.html" hreflang="fil" lang="fil">Filipino</a></li><li><a href="../../../es/blog/ai-content-detectors-explained/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/blog/ai-content-detectors-explained/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../de/blog/ai-content-detectors-explained/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../pt/blog/ai-content-detectors-explained/index.html" hreflang="pt" lang="pt">Português</a></li><li><a href="../../../ar/blog/ai-content-detectors-explained/index.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../../ru/blog/ai-content-detectors-explained/index.html" hreflang="ru" lang="ru">Русский</a></li></ul></details><script>document.addEventListener('click',function(e){var a=e.target.closest('.langsw a[hreflang]');if(a&&typeof gtag==='function')gtag('event','language_switch',{language_from:document.documentElement.lang,language_to:a.getAttribute('hreflang'),page_path:location.pathname});var d=document.querySelector('.langsw[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script><!--/i18n:langsw--></nav>
+</div></header>
+<main id="main">
+<article class="post"><div class="wrap narrow head"><nav class="crumbs" aria-label="이동 경로"><a href="../../index.html">GPT3 Marketing</a> / <a href="../index.html">블로그</a> / 에디토리얼</nav>
+<h1 style="margin-top:18px">AI 콘텐츠 탐지기: 잡아내는 것, 놓치는 것, 그리고 생각보다 덜 중요한 이유</h1><p class="meta">2026년 12월 13일 · 5분 분량 · GPT3 Marketing 편집팀 · <a href="#faq">FAQ</a></p></div>
+<div class="wrap" style="max-width:1000px"><figure class="cover" style="margin:0 0 40px"><img src="../../../assets/img/b02.webp" alt="레트로 단말기에서 나오는 목소리 파형에 귀 기울이는 탐침과 체크박스 클립보드, 좌우 반전 클로즈업" width="1536" height="1024" fetchpriority="high"></figure></div>
+<div class="wrap narrow prose"><p class="answer">AI 콘텐츠 탐지기는 글이 통계적으로 얼마나 예측 가능한지 추정해 모델이 썼는지를 추측합니다. 양방향 모두 신뢰하기 어렵습니다. 특히 평이하거나 비원어민의 영어는 사람이 썼어도 AI로 판정될 수 있고, 편집된 AI 글은 놓칠 수 있습니다. 마케팅팀에게 탐지 점수는 좋은 품질 지표가 아닙니다. 콘텐츠가 정확한지, 구체적인지, 브랜드다운지, 독자에게 쓸모 있는지로 판단하세요.</p>
+<h2>신호는 무엇인가?</h2>
+<p>Google Trends에서 이번 분기 'ai content detector' 검색량이 약 60% 늘었고, AI 글을 사람답게 만드는 방법에 대한 검색도 빠르게 늘었습니다. 팀들은 '걸릴까 봐' 걱정합니다. 더 나은 질문은 그 콘텐츠가 좋은가입니다.</p>
+<h2>탐지기는 어떻게 작동하는가?</h2>
+<p>대부분은 앞의 단어들을 고려했을 때 각 단어가 얼마나 예측 가능한지, 그리고 그 예측 가능성이 글 전체에서 얼마나 달라지는지를 봅니다. 단어 선택이 매우 고르고 매우 그럴듯하면 모델이 쓴 것으로 봅니다. 이는 통계적 추측이지, 지문이 아닙니다.</p>
+<h2>왜 틀리는가?</h2>
+<ul>
+<li><strong>오탐:</strong> 단순하거나 격식 있거나 비원어민이 쓴 글은 예측 가능해 보여 AI로 판정될 수 있습니다.</li>
+<li><strong>미탐:</strong> 편집하거나 바꿔 쓴 AI 글은 흔히 통과합니다.</li>
+<li><strong>변화:</strong> 새 모델은 저마다 다르게 쓰고, 탐지기는 늘 뒤처집니다.</li>
+</ul>
+<blockquote>탐지 점수는 글이 어떻게 쓰였는지를 말해 준다. 쓸 가치가 있었는지는 말해 주지 않는다.</blockquote>
+<h2>실제 사례는 어떤 모습인가?</h2>
+<p>한 가상의 에이전시는 발행 전에 모든 글을 탐지기에 돌려 기준을 넘으면 다시 썼습니다. 작가들은 점수를 낮추려고 문장을 늘리기 시작했고, 가독성은 떨어졌습니다. 팀이 탐지기 점검을 정확성, 분명한 주장, 오디언스의 언어를 확인하는 편집 체크리스트로 바꾸자 글은 짧아졌고, 탐지 점수는 나빠지지 않았으며, 독자는 더 오래 머물렀습니다.</p>
+<h2>대신 무엇을 측정해야 하는가?</h2>
+<p>정확성, 차별성, 그리고 독자의 반응입니다. <a href="../why-ai-content-sounds-the-same/index.html">AI 콘텐츠가 다 비슷하게 들리는 이유</a>의 로고 바꾸기 테스트를 해 보고, <a href="../human-edited-content-at-scale/index.html">사람이 편집한 콘텐츠를 규모 있게</a>처럼 사람 편집자의 역할을 분명히 정하세요. AI 사용을 밝힌다면 <a href="../ai-content-disclosure-for-brands/index.html">브랜드의 AI 사용 고지</a>에서 다룬 것처럼 정직하게 하세요.</p>
+<section id="faq" style="padding:40px 0 0"><h2>자주 묻는 질문</h2><details><summary>AI 콘텐츠 탐지기는 정확한가?</summary><p>믿을 만하지 않습니다. 사람이 쓴 글을 AI로 판정하기도 하고 편집된 AI 글을 놓치기도 하므로, 점수를 증거로 취급해서는 안 됩니다.</p></details><details><summary>Google은 AI가 쓴 콘텐츠에 불이익을 주는가?</summary><p>Google은 콘텐츠가 어떻게 만들어졌는지가 아니라 유용하고 독창적인지에 주목한다고 밝혀 왔습니다. 어떻게 만들었든 가치 낮은 콘텐츠가 위험입니다.</p></details><details><summary>마케팅팀은 AI 탐지기를 써야 하는가?</summary><p>품질 점검으로는 약합니다. 정확성, 구체성, 브랜드 보이스를 확인하는 편집 체크리스트가 더 유용합니다.</p></details></section>
+<div class="cta-box"><h2>보이스 진단 예약하기</h2><p>저희는 2020년 GPT-3 API가 열린 여름부터 언어 모델로 글을 써 왔습니다. 실제 오디언스가 반응하는 것에 기반한 브랜드 보이스 시스템, 프롬프트 라이브러리, 사람이 편집하는 콘텐츠 운영 체계를 만듭니다.</p><a class="btn" href="mailto:ask@gpt3.marketing?subject=Voice%20audit%20request%3A%20GPT3%20Marketing%20%28re%3A%20AI%20content%20detectors%3A%20what%20they%20catch%2C%20what%20they%20miss%20and%20why%20it%20matters%20less%20than%20you%20think%29">ask@gpt3.marketing으로 이메일 보내기 →</a></div>
+</div></article>
+<section class="alt"><div class="wrap"><h2>계속 읽기</h2><div class="grid g3" style="margin-top:28px"><a class="post-card" href="../how-to-humanise-ai-content/index.html"><img src="../../../assets/img/b01-640.webp" alt="레트로 단말기 프린터에서 나온 종이 위에 편집자의 연필이 호박색 교정 표시를 남기는 모습, 표시를 가까이 잘라낸 장면" width="640" height="427" loading="lazy"><div class="b"><span class="tag">에디토리얼</span><h3>AI를 쓰지 않은 척하지 않고 AI 콘텐츠를 사람답게 만드는 법</h3><p>이번 분기 AI 콘텐츠를 사람답게 만드는 방법에 대한 검색량이 약 200% 늘었습니다. 리라이팅 도구가 핵심을 놓치는 이유, AI를 활용한 콘텐츠를 정말 사람이 쓴 것처럼 읽히게 하는 것, 그리고 효과적인 편집 루틴을 정리했습니다.</p><div class="meta" style="margin-top:12px">2026년 12월 13일 · 6분 분량</div></div></a><a class="post-card" href="../ai-content-disclosure-for-brands/index.html"><img src="../../../assets/img/b07-640.webp" alt="레트로 기계에서 나오는 콘텐츠 카드 컨베이어 앞의 사람 편집자들, 카드 한 장을 마무리하는 손을 가까이 잘라낸 장면" width="640" height="427" loading="lazy"><div class="b"><span class="tag">전략</span><h3>브랜드의 AI 사용 고지: 언제, 어떻게 AI를 썼다고 말할까</h3><p>오디언스가 AI 콘텐츠에 반발하면서, 언제 AI 사용을 밝혀야 하는지 묻는 브랜드가 늘고 있습니다. 무엇에 표시해야 하는지, 플랫폼의 요구 사항, 그리고 변명처럼 들리지 않게 말하는 법을 담은 실용 가이드입니다.</p><div class="meta" style="margin-top:12px">2026년 12월 13일 · 6분 분량</div></div></a><a class="post-card" href="../writing-for-ai-search/index.html"><img src="../../../assets/img/b09-640.webp" alt="군중 실루엣의 대화 실타래가 레트로 단말기로 흘러드는 모습, 짜여 나온 밝은 작품을 보여 주는 좌우 반전 장면" width="640" height="427" loading="lazy"><div class="b"><span class="tag">전략</span><h3>AI 검색을 위한 글쓰기: 어시스턴트가 인용하는 콘텐츠</h3><p>이번 분기 AI 검색 노출에 관한 검색이 10배 넘게 늘었습니다. AI 어시스턴트가 무엇을 인용할지 고르는 방식, 어시스턴트가 활용할 수 있는 콘텐츠 구성법, 그리고 첫 독자가 기계일 때도 보이스가 중요한 이유를 정리했습니다.</p><div class="meta" style="margin-top:12px">2026년 12월 13일 · 6분 분량</div></div></a></div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><div style="margin-bottom:18px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 40" width="250" height="40" role="img" aria-label="GPT3 Marketing 로고"><rect width="40" height="40" rx="4" fill="#E8A33D"/><path d="M9 13l7 7-7 7" fill="none" stroke="#1C2420" stroke-width="3.6" stroke-linecap="square"/><rect x="19" y="25" width="12" height="3.6" fill="#1C2420"/><text x="50" y="28" font-family="'IBM Plex Mono', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4"><tspan fill="#FFFFFF">gpt3</tspan><tspan fill="#E8A33D">.marketing</tspan></text></svg></div><p style="max-width:30em">브랜드가 브랜드답게 들리도록 지켜 주는, 오랜 역사의 생성형 AI 콘텐츠 컨설팅.</p>
+<p class="partner">기술 파트너 <a href="https://somin.ai/" class="somin" style="text-decoration:none"><b>SO</b><i>MIN</i></a></p>
+<p><a class="btn" href="mailto:ask@gpt3.marketing?subject=Voice%20audit%20request%3A%20GPT3%20Marketing">보이스 진단 예약하기</a></p>
+<p>이메일 <a href="mailto:ask@gpt3.marketing">ask@gpt3.marketing</a></p></div>
+<div><h4>GPT3 Marketing</h4><ul style="list-style:none;padding:0;margin:0;line-height:2.1"><li><a href="../../index.html#services">하는 일</a></li><li><a href="../index.html">인사이트</a></li><li><a href="../../index.html#about">소개</a></li><li><a href="../../index.html#faq">FAQ</a></li><li><a href="../../../brand/index.html">브랜드 가이드라인</a></li><li><a href="https://gpt3.marketing/feed.xml">RSS</a></li></ul></div>
+<div><h4>Powered by SOMIN</h4><ul style="list-style:none;padding:0;margin:0;line-height:2.1"><li><a href="https://somin.ai/" rel="noopener">somin.ai</a></li><li><a href="https://somin.ai/cases-ai-marketing-strategy/" rel="noopener">사례 연구</a></li><li><a href="https://somin.ai/somin-for-brands/" rel="noopener">브랜드용</a></li><li><a href="https://somin.ai/somin-for-agencies/" rel="noopener">에이전시용</a></li></ul></div>
+</div>
+<h4>네트워크</h4>
+<nav class="network" aria-label="자매 회사"><a href="https://mondays.marketing/" rel="noopener">Marketing Mondays<span>매주 월요일 해독하는 하나의 실제 시그널</span></a><a href="https://somonitor.ai/" rel="noopener">Somonitor<span>검증할 수 있는 상시 리스닝</span></a><a href="https://fmedia.marketing/" rel="noopener">FMedia<span>수익으로 측정하는 유료 트래픽</span></a><a href="https://agentc.marketing/" rel="noopener">AgentC<span>에이전트가 연주하고, 사람이 지휘합니다.</span></a><a href="https://gpt5.marketing/" rel="noopener">GPT5 Marketing<span>추론 모델 시대에 맞게 재설계한 마케팅</span></a><a href="https://mindfuse.sg/" rel="noopener">Mindfuse<span>동남아시아를 위해 해독한 소비자 심리와 문화</span></a><a href="https://snmrush.com/" rel="noopener">SNMRush<span>Search, Neural answers, Mentions. 하나의 러시.</span></a></nav>
+<p style="margin-top:40px;font-size:13px">© 2026 GPT3 Marketing · gpt3.marketing · 싱가포르. GPT3 Marketing은 독립 컨설팅이며 OpenAI와 제휴 관계가 없습니다. </p>
+</div></footer>
+</body></html>

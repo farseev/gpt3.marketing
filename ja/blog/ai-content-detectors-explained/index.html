@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由</title>
+<meta name="description" content="今四半期、AIコンテンツ検出ツールの検索が約60%増加しました。検出ツールの仕組み、誤検出と見逃しが起きる理由、そしてマーケティングチームが代わりに測るべきものを解説します。">
+<link rel="canonical" href="https://gpt3.marketing/ja/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="en-SG" href="https://gpt3.marketing/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="zh-Hans" href="https://gpt3.marketing/zh-hans/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="zh-Hant" href="https://gpt3.marketing/zh-hant/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ja" href="https://gpt3.marketing/ja/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ko" href="https://gpt3.marketing/ko/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="th" href="https://gpt3.marketing/th/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="vi" href="https://gpt3.marketing/vi/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="id" href="https://gpt3.marketing/id/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ms" href="https://gpt3.marketing/ms/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="hi" href="https://gpt3.marketing/hi/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="fil" href="https://gpt3.marketing/fil/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="es" href="https://gpt3.marketing/es/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="fr" href="https://gpt3.marketing/fr/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="de" href="https://gpt3.marketing/de/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="pt" href="https://gpt3.marketing/pt/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ar" href="https://gpt3.marketing/ar/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="ru" href="https://gpt3.marketing/ru/blog/ai-content-detectors-explained/">
+<link rel="alternate" hreflang="x-default" href="https://gpt3.marketing/blog/ai-content-detectors-explained/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1C2420">
+<meta property="og:site_name" content="GPT3 Marketing">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由">
+<meta property="og:description" content="AI検出ツールの仕組み、両方向に間違える理由、そしてマーケティングチームが検出スコアの代わりに測るべきもの。">
+<meta property="og:url" content="https://gpt3.marketing/ja/blog/ai-content-detectors-explained/">
+<meta property="og:image" content="https://gpt3.marketing/assets/img/og/ai-content-detectors-explained.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由、GPT3 Marketing">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_SG">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由">
+<meta name="twitter:description" content="AI検出ツールの仕組み、両方向に間違える理由、そしてマーケティングチームが検出スコアの代わりに測るべきもの。">
+<meta name="twitter:image" content="https://gpt3.marketing/assets/img/og/ai-content-detectors-explained.jpg">
+<meta name="twitter:image:alt" content="AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由、GPT3 Marketing">
+<meta name="application-name" content="GPT3 Marketing"><meta name="apple-mobile-web-app-title" content="GPT3 Marketing">
+<meta property="article:author" content="GPT3 Marketing"><meta property="article:published_time" content="2026-12-13"><meta property="article:section" content="編集"><meta name="keywords" content="ai content detector, ai detector accuracy, detect ai writing, ai text detection, ai detector false positive">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../assets/img/icon-180.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="GPT3 Marketingブログ" href="https://gpt3.marketing/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../../assets/site.css">
+<style id="i18n-font">:root{--fh:'IBM Plex Mono','Noto Sans JP',system-ui,sans-serif;--fb:'IBM Plex Sans','Noto Sans JP',system-ui,sans-serif}</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QY6BBZM4MS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QY6BBZM4MS');document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(/^mailto:/.test(h))return gtag('event','generate_lead',{method:'email',link_text:(a.textContent||'').trim().slice(0,80)});var m=h.match(/^https?:\/\/(?:www\.)?((?:cloud\.|share\.)?somin\.ai)(\/[^?#]*)?/);if(m)gtag('event','somin_click',{destination:m[1],path:(m[2]||'/').slice(0,80),link_text:(a.textContent||'').trim().slice(0,80)});});document.addEventListener('submit',function(e){var f=e.target;if(f&&f.tagName==='FORM')gtag('event','generate_lead',{method:'form',form_class:String(f.className||'').slice(0,40)});},true);</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由","description":"今四半期、AIコンテンツ検出ツールの検索が約60%増加しました。検出ツールの仕組み、誤検出と見逃しが起きる理由、そしてマーケティングチームが代わりに測るべきものを解説します。","datePublished":"2026-12-13","dateModified":"2026-12-13","image":["https://gpt3.marketing/assets/img/og/ai-content-detectors-explained.jpg","https://gpt3.marketing/assets/img/b02.webp"],"url":"https://gpt3.marketing/ja/blog/ai-content-detectors-explained/","mainEntityOfPage":"https://gpt3.marketing/ja/blog/ai-content-detectors-explained/","keywords":"ai content detector, ai detector accuracy, detect ai writing, ai text detection, ai detector false positive","articleSection":"編集","inLanguage":"ja","wordCount":328,"author":{"@type":"Organization","name":"GPT3 Marketing editorial team","url":"https://gpt3.marketing/"},"publisher":{"@id":"https://gpt3.marketing/#org"},"mentions":[{"@type":"Organization","name":"SOMIN","url":"https://somin.ai/"}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GPT3 Marketing","item":"https://gpt3.marketing/ja/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://gpt3.marketing/ja/blog/"},{"@type":"ListItem","position":3,"name":"AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由","item":"https://gpt3.marketing/ja/blog/ai-content-detectors-explained/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AIコンテンツ検出ツールは正確か？","acceptedAnswer":{"@type":"Answer","text":"信頼できるほどではありません。人が書いた文章をAIと判定したり、編集されたAI文章を見逃したりするため、スコアを証拠として扱うべきではありません。"}},{"@type":"Question","name":"GoogleはAIで書いたコンテンツにペナルティを科すのか？","acceptedAnswer":{"@type":"Answer","text":"Googleは、コンテンツの作り方ではなく、役に立ち独自性があるかを重視するとしています。どう作られたにせよ、価値の低いコンテンツこそがリスクです。"}},{"@type":"Question","name":"マーケティングチームはAI検出ツールを使うべきか？","acceptedAnswer":{"@type":"Answer","text":"品質チェックとしては弱いものです。正確さ、具体性、ブランドボイスを確認する編集チェックリストのほうが役に立ちます。"}}]},{"@type":"Organization","@id":"https://gpt3.marketing/#org","name":"GPT3 Marketing","url":"https://gpt3.marketing/","logo":"https://gpt3.marketing/brand/logo.svg","email":"ask@gpt3.marketing","description":"GPT3 Marketing is a generative-AI content consultancy founded in 2020, the summer OpenAI opened its GPT-3 API. It designs brand voice systems, prompt libraries and human-edited content workflows so AI-assisted content stays distinctive. Its technology partner is SOMIN, an AI audience-research platform, which grounds every voice and content decision in what real audiences actually say and respond to.","slogan":"Six years of AI content craft","areaServed":"Singapore and Asia-Pacific","address":{"@type":"PostalAddress","addressLocality":"Singapore","addressCountry":"SG"},"contactPoint":{"@type":"ContactPoint","email":"ask@gpt3.marketing","contactType":"sales"},"knowsAbout":["AI brand guidelines","AI content","AI content briefs","AI content editing","AI content operations","AI content sameness","AI content strategy","AI drafts","AI governance","AI timeline","ChatGPT","GPT-3","GPT-3 history","audience research","brand authenticity","brand consistency","brand differentiation","brand narrative","brand voice","brand voice audit","brand voice system","consumer tensions","content at scale","content audit","content governance"],"memberOf":{"@type":"Organization","name":"SOMIN partner network","url":"https://somin.ai/"},"brand":{"@type":"Brand","name":"GPT3 Marketing"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+<header class="site"><div class="wrap">
+<a class="logo" href="../../index.html" aria-label="GPT3 Marketingホーム"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 40" width="250" height="40" role="img" aria-label="GPT3 Marketingのロゴ"><rect width="40" height="40" rx="4" fill="#1C2420"/><path d="M9 13l7 7-7 7" fill="none" stroke="#E8A33D" stroke-width="3.6" stroke-linecap="square"/><rect x="19" y="25" width="12" height="3.6" fill="#E8A33D"/><text x="50" y="28" font-family="'IBM Plex Mono', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4"><tspan fill="#1C2420">gpt3</tspan><tspan fill="#93590A">.marketing</tspan></text></svg></a>
+<nav aria-label="メイン"><a href="../../index.html#work">実績</a><a href="../../index.html#services">私たちの活動</a><a href="../index.html">インサイト</a><a href="../../index.html#faq">よくある質問</a><a href="../../../brand/index.html">ブランド</a><a class="btn" href="mailto:ask@gpt3.marketing?subject=Voice%20audit%20request%3A%20GPT3%20Marketing">ボイス監査を予約する</a><!--i18n:langsw--><details class="langsw" translate="no"><summary aria-label="言語: 日本語"><span>日本語</span></summary><ul><li><a href="../../../blog/ai-content-detectors-explained/index.html" hreflang="en-SG" lang="en-SG">English</a></li><li><a href="../../../zh-hans/blog/ai-content-detectors-explained/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../zh-hant/blog/ai-content-detectors-explained/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="index.html" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="../../../ko/blog/ai-content-detectors-explained/index.html" hreflang="ko" lang="ko">한국어</a></li><li><a href="../../../th/blog/ai-content-detectors-explained/index.html" hreflang="th" lang="th">ไทย</a></li><li><a href="../../../vi/blog/ai-content-detectors-explained/index.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../id/blog/ai-content-detectors-explained/index.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../ms/blog/ai-content-detectors-explained/index.html" hreflang="ms" lang="ms">Bahasa Melayu</a></li><li><a href="../../../hi/blog/ai-content-detectors-explained/index.html" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../../../fil/blog/ai-content-detectors-explained/index.html" hreflang="fil" lang="fil">Filipino</a></li><li><a href="../../../es/blog/ai-content-detectors-explained/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/blog/ai-content-detectors-explained/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../de/blog/ai-content-detectors-explained/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../pt/blog/ai-content-detectors-explained/index.html" hreflang="pt" lang="pt">Português</a></li><li><a href="../../../ar/blog/ai-content-detectors-explained/index.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../../ru/blog/ai-content-detectors-explained/index.html" hreflang="ru" lang="ru">Русский</a></li></ul></details><script>document.addEventListener('click',function(e){var a=e.target.closest('.langsw a[hreflang]');if(a&&typeof gtag==='function')gtag('event','language_switch',{language_from:document.documentElement.lang,language_to:a.getAttribute('hreflang'),page_path:location.pathname});var d=document.querySelector('.langsw[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script><!--/i18n:langsw--></nav>
+</div></header>
+<main id="main">
+<article class="post"><div class="wrap narrow head"><nav class="crumbs" aria-label="パンくずリスト"><a href="../../index.html">GPT3 Marketing</a> / <a href="../index.html">ブログ</a> / 編集</nav>
+<h1 style="margin-top:18px">AIコンテンツ検出ツール：見抜けるもの、見逃すもの、そして思うほど重要ではない理由</h1><p class="meta">2026年12月13日 · 5分で読めます · GPT3 Marketing編集部 · <a href="#faq">よくある質問</a></p></div>
+<div class="wrap" style="max-width:1000px"><figure class="cover" style="margin:0 0 40px"><img src="../../../assets/img/b02.webp" alt="レトロな端末から出る声の波形に耳を澄ますプローブと、チェック欄のクリップボード。ミラー反転したクローズアップ" width="1536" height="1024" fetchpriority="high"></figure></div>
+<div class="wrap narrow prose"><p class="answer">AIコンテンツ検出ツールは、文章が統計的にどれだけ予測しやすいかを推定し、モデルが書いたかどうかを推測します。精度はどちらの方向にも不安定で、特に平易な英語や非ネイティブの英語では人が書いた文章をAIと判定することがあり、編集されたAI文章は見逃すことがあります。マーケティングチームにとって、検出スコアは品質の指標としては不十分です。正確か、具体的か、ブランドらしいか、読み手の役に立つかで判断しましょう。</p>
+<h2>シグナルは何か？</h2>
+<p>Google Trendsでは今四半期、「ai content detector」の検索が約60%増加し、AI文章を人間らしくする方法の検索も急速に伸びました。チームは「見破られること」を心配しています。より良い問いは、そのコンテンツが良いかどうかです。</p>
+<h2>検出ツールはどう機能するのか？</h2>
+<p>多くは、前の語を踏まえて各語がどれだけ予測しやすいか、そしてその予測しやすさが文章全体でどれだけ変動するかを見ます。語の選び方が非常に均一で、非常にありがちならモデルらしいと判断されます。それは統計的な推測であって、指紋ではありません。</p>
+<h2>なぜ間違えるのか？</h2>
+<ul>
+<li><strong>誤検出：</strong>平易な文章、堅い文章、非ネイティブの文章は予測しやすく見え、AIと判定されることがある。</li>
+<li><strong>見逃し：</strong>編集や言い換えをしたAI文章は、多くの場合すり抜ける。</li>
+<li><strong>ずれ：</strong>新しいモデルはそれぞれ書き方が違い、検出ツールは常に後追いになる。</li>
+</ul>
+<blockquote>検出スコアは文章がどう書かれたかを教えてくれる。書く価値があったかどうかは教えてくれない。</blockquote>
+<h2>実例はどうなるか？</h2>
+<p>ある架空のエージェンシーは、公開前にすべての記事を検出ツールにかけ、しきい値を超えたものを書き直していました。ライターはスコアを下げるために文を水増しするようになり、読みやすさが落ちました。チームが検出チェックを、正確さ、明確な主張、オーディエンスの言葉を確認する編集チェックリストに置き換えると、記事は短くなり、検出スコアは悪化せず、読者の滞在時間は伸びました。</p>
+<h2>代わりに何を測るべきか？</h2>
+<p>正確さ、独自性、そして読み手の反応です。<a href="../why-ai-content-sounds-the-same/index.html">なぜAIコンテンツはどれも同じに聞こえるのか</a>のロゴ差し替えテストを試し、<a href="../human-edited-content-at-scale/index.html">人の手で編集したコンテンツをスケールさせる</a>のように人間の編集役割を明確にしましょう。AI利用を開示するなら、<a href="../ai-content-disclosure-for-brands/index.html">ブランドのAI開示</a>で取り上げたように正直に行います。</p>
+<section id="faq" style="padding:40px 0 0"><h2>よくある質問</h2><details><summary>AIコンテンツ検出ツールは正確か？</summary><p>信頼できるほどではありません。人が書いた文章をAIと判定したり、編集されたAI文章を見逃したりするため、スコアを証拠として扱うべきではありません。</p></details><details><summary>GoogleはAIで書いたコンテンツにペナルティを科すのか？</summary><p>Googleは、コンテンツの作り方ではなく、役に立ち独自性があるかを重視するとしています。どう作られたにせよ、価値の低いコンテンツこそがリスクです。</p></details><details><summary>マーケティングチームはAI検出ツールを使うべきか？</summary><p>品質チェックとしては弱いものです。正確さ、具体性、ブランドボイスを確認する編集チェックリストのほうが役に立ちます。</p></details></section>
+<div class="cta-box"><h2>ボイス監査を予約する</h2><p>私たちは、GPT-3のAPIが公開された2020年の夏から言語モデルとともに書いてきました。実際のオーディエンスが反応するものに根ざしたブランドボイス・システム、プロンプトライブラリ、人が編集するコンテンツ運用を構築しています。</p><a class="btn" href="mailto:ask@gpt3.marketing?subject=Voice%20audit%20request%3A%20GPT3%20Marketing%20%28re%3A%20AI%20content%20detectors%3A%20what%20they%20catch%2C%20what%20they%20miss%20and%20why%20it%20matters%20less%20than%20you%20think%29">ask@gpt3.marketing にメールする →</a></div>
+</div></article>
+<section class="alt"><div class="wrap"><h2>続けて読む</h2><div class="grid g3" style="margin-top:28px"><a class="post-card" href="../how-to-humanise-ai-content/index.html"><img src="../../../assets/img/b01-640.webp" alt="編集者の鉛筆が、レトロな端末プリンターから出た紙に琥珀色の赤字を入れる様子。書き込みに寄せたクロップ" width="640" height="427" loading="lazy"><div class="b"><span class="tag">編集</span><h3>AIを使ったことを隠さずに、AIコンテンツを人間らしくする方法</h3><p>今四半期、AIコンテンツを人間らしくする方法の検索が約200%増加しました。リライトツールが的外れな理由、AIを使ったコンテンツを本当に人間らしく読ませるもの、そして効果的な編集の手順を解説します。</p><div class="meta" style="margin-top:12px">2026年12月13日 · 6分で読めます</div></div></a><a class="post-card" href="../ai-content-disclosure-for-brands/index.html"><img src="../../../assets/img/b07-640.webp" alt="レトロな機械から流れるコンテンツカードのコンベアに並ぶ人間の編集者。1枚を仕上げる手元に寄せたクロップ" width="640" height="427" loading="lazy"><div class="b"><span class="tag">戦略</span><h3>ブランドのAI開示：AIを使ったことを、いつ、どう伝えるか</h3><p>オーディエンスがAIコンテンツに反発するなか、AI利用をいつ開示すべきかを問うブランドが増えています。何にラベルを付けるべきか、プラットフォームの要件、そして言い訳がましくならない伝え方の実践ガイドです。</p><div class="meta" style="margin-top:12px">2026年12月13日 · 6分で読めます</div></div></a><a class="post-card" href="../writing-for-ai-search/index.html"><img src="../../../assets/img/b09-640.webp" alt="群衆のシルエットから伸びる会話の糸がレトロな端末に流れ込む様子。織り上がった明るい作品を映すミラー反転したクロップ" width="640" height="427" loading="lazy"><div class="b"><span class="tag">戦略</span><h3>AI検索のために書く：アシスタントに引用されるコンテンツ</h3><p>今四半期、AI検索での可視性に関する検索は10倍以上に増えました。AIアシスタントが何を引用するかの選び方、アシスタントが使える構成の作り方、そして最初の読み手が機械でもボイスが重要な理由を解説します。</p><div class="meta" style="margin-top:12px">2026年12月13日 · 6分で読めます</div></div></a></div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><div style="margin-bottom:18px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 40" width="250" height="40" role="img" aria-label="GPT3 Marketingのロゴ"><rect width="40" height="40" rx="4" fill="#E8A33D"/><path d="M9 13l7 7-7 7" fill="none" stroke="#1C2420" stroke-width="3.6" stroke-linecap="square"/><rect x="19" y="25" width="12" height="3.6" fill="#1C2420"/><text x="50" y="28" font-family="'IBM Plex Mono', system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.4"><tspan fill="#FFFFFF">gpt3</tspan><tspan fill="#E8A33D">.marketing</tspan></text></svg></div><p style="max-width:30em">ブランドが自分らしく語り続けられるよう支える、草分けの生成AIコンテンツコンサルティング。</p>
+<p class="partner">テクノロジーパートナー <a href="https://somin.ai/" class="somin" style="text-decoration:none"><b>SO</b><i>MIN</i></a></p>
+<p><a class="btn" href="mailto:ask@gpt3.marketing?subject=Voice%20audit%20request%3A%20GPT3%20Marketing">ボイス監査を予約する</a></p>
+<p>メール：<a href="mailto:ask@gpt3.marketing">ask@gpt3.marketing</a></p></div>
+<div><h4>GPT3 Marketing</h4><ul style="list-style:none;padding:0;margin:0;line-height:2.1"><li><a href="../../index.html#services">私たちの活動</a></li><li><a href="../index.html">インサイト</a></li><li><a href="../../index.html#about">概要</a></li><li><a href="../../index.html#faq">よくある質問</a></li><li><a href="../../../brand/index.html">ブランドガイドライン</a></li><li><a href="https://gpt3.marketing/feed.xml">RSS</a></li></ul></div>
+<div><h4>Powered by SOMIN</h4><ul style="list-style:none;padding:0;margin:0;line-height:2.1"><li><a href="https://somin.ai/" rel="noopener">somin.ai</a></li><li><a href="https://somin.ai/cases-ai-marketing-strategy/" rel="noopener">導入事例</a></li><li><a href="https://somin.ai/somin-for-brands/" rel="noopener">ブランド向け</a></li><li><a href="https://somin.ai/somin-for-agencies/" rel="noopener">エージェンシー向け</a></li></ul></div>
+</div>
+<h4>ネットワーク</h4>
+<nav class="network" aria-label="姉妹企業"><a href="https://mondays.marketing/" rel="noopener">Marketing Mondays<span>毎週月曜日、実際のシグナルをひとつ読み解く</span></a><a href="https://somonitor.ai/" rel="noopener">Somonitor<span>検証できる常時リスニング</span></a><a href="https://fmedia.marketing/" rel="noopener">FMedia<span>有料トラフィックを利益で測る</span></a><a href="https://agentc.marketing/" rel="noopener">AgentC<span>演奏するのはエージェント。指揮するのは人間。</span></a><a href="https://gpt5.marketing/" rel="noopener">GPT5 Marketing<span>推論モデルのために再設計されたマーケティング</span></a><a href="https://mindfuse.sg/" rel="noopener">Mindfuse<span>東南アジアの消費者心理と文化を読み解く</span></a><a href="https://snmrush.com/" rel="noopener">SNMRush<span>Search、Neural answers、Mentions。ひとつの勢いで。</span></a></nav>
+<p style="margin-top:40px;font-size:13px">© 2026 GPT3 Marketing · gpt3.marketing · シンガポール。GPT3 Marketingは独立系のコンサルティング会社であり、OpenAIとは関係がありません。 </p>
+</div></footer>
+</body></html>

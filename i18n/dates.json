@@ -1,15 +1,31 @@
 {
 "/ar/": [
-"b1cd0da3d1",
-"2026-11-08"
+"acb042dd71",
+"2026-12-13"
 ],
 "/ar/blog/": [
-"02e6e02462",
-"2026-11-08"
+"d3afa80f4f",
+"2026-12-13"
+],
+"/ar/blog/ai-content-detectors-explained/": [
+"874bbd4c14",
+"2026-12-13"
+],
+"/ar/blog/ai-content-disclosure-for-brands/": [
+"b2b6f61828",
+"2026-12-13"
+],
+"/ar/blog/ai-email-copy-that-sounds-human/": [
+"6d80f89abf",
+"2026-12-13"
 ],
 "/ar/blog/audience-grounded-ai-content/": [
 "eb9d731de5",
 "2026-11-08"
+],
+"/ar/blog/audiences-pushing-back-on-ai-content/": [
+"d5267dad4e",
+"2026-12-13"
 ],
 "/ar/blog/authenticity-outlasts-trends/": [
 "48c9726286",
@@ -19,6 +35,10 @@
 "6be5efd826",
 "2026-11-08"
 ],
+"/ar/blog/content-trends-2027/": [
+"e6361a1008",
+"2026-12-13"
+],
 "/ar/blog/few-shot-prompting-lessons-2020/": [
 "ca80a03fa7",
 "2026-11-08"
@@ -27,17 +47,33 @@
 "f6374319ab",
 "2026-11-08"
 ],
+"/ar/blog/how-to-humanise-ai-content/": [
+"a72bfea2db",
+"2026-12-13"
+],
 "/ar/blog/how-to-run-a-brand-voice-audit/": [
 "c45d5c4caf",
 "2026-11-08"
+],
+"/ar/blog/how-to-use-chatgpt-for-marketing/": [
+"2c85e9abcf",
+"2026-12-13"
 ],
 "/ar/blog/human-edited-content-at-scale/": [
 "bb286259ec",
 "2026-11-08"
 ],
+"/ar/blog/marketing-engineer-and-the-editor/": [
+"2543dc6fdb",
+"2026-12-13"
+],
 "/ar/blog/prompt-library-governance/": [
 "7ba17aad29",
 "2026-11-08"
+],
+"/ar/blog/prompt-templates-for-marketers/": [
+"80cb144b91",
+"2026-12-13"
 ],
 "/ar/blog/why-ai-content-sounds-the-same/": [
 "993d30e75f",
@@ -47,17 +83,37 @@
 "d2c0c24297",
 "2026-11-08"
 ],
+"/ar/blog/writing-for-ai-search/": [
+"2013ed90aa",
+"2026-12-13"
+],
 "/de/": [
-"664e6ed0ba",
-"2026-11-08"
+"677bea4d9b",
+"2026-12-13"
 ],
 "/de/blog/": [
-"9056a1380e",
-"2026-11-08"
+"c675ff53bd",
+"2026-12-13"
+],
+"/de/blog/ai-content-detectors-explained/": [
+"1de9fabc96",
+"2026-12-13"
+],
+"/de/blog/ai-content-disclosure-for-brands/": [
+"6d44ac0d09",
+"2026-12-13"
+],
+"/de/blog/ai-email-copy-that-sounds-human/": [
+"b921a8721a",
+"2026-12-13"
 ],
 "/de/blog/audience-grounded-ai-content/": [
 "921ddc3780",
 "2026-11-08"
+],
+"/de/blog/audiences-pushing-back-on-ai-content/": [
+"e64bcdae8e",
+"2026-12-13"
 ],
 "/de/blog/authenticity-outlasts-trends/": [
 "75cc6125e4",
@@ -67,6 +123,10 @@
 "6c8b999d0a",
 "2026-11-08"
 ],
+"/de/blog/content-trends-2027/": [
+"42f2213a5e",
+"2026-12-13"
+],
 "/de/blog/few-shot-prompting-lessons-2020/": [
 "d58de77d66",
 "2026-11-08"
@@ -75,17 +135,33 @@
 "fc2ecb8fcb",
 "2026-11-08"
 ],
+"/de/blog/how-to-humanise-ai-content/": [
+"ccb8943bad",
+"2026-12-13"
+],
 "/de/blog/how-to-run-a-brand-voice-audit/": [
 "01c1ad01cc",
 "2026-11-08"
+],
+"/de/blog/how-to-use-chatgpt-for-marketing/": [
+"798081f212",
+"2026-12-13"
 ],
 "/de/blog/human-edited-content-at-scale/": [
 "59b1fc514b",
 "2026-11-08"
 ],
+"/de/blog/marketing-engineer-and-the-editor/": [
+"b1bd2ee45e",
+"2026-12-13"
+],
 "/de/blog/prompt-library-governance/": [
 "0592de16dd",
 "2026-11-08"
+],
+"/de/blog/prompt-templates-for-marketers/": [
+"a2eb4a7a48",
+"2026-12-13"
 ],
 "/de/blog/why-ai-content-sounds-the-same/": [
 "7a83e2c5d5",
@@ -95,17 +171,37 @@
 "d2d8b7e94c",
 "2026-11-08"
 ],
+"/de/blog/writing-for-ai-search/": [
+"5ee320501c",
+"2026-12-13"
+],
 "/es/": [
-"188db227c6",
-"2026-11-08"
+"37bd036ac8",
+"2026-12-13"
 ],
 "/es/blog/": [
-"70d6faa25b",
-"2026-11-08"
+"45e96e4bda",
+"2026-12-13"
+],
+"/es/blog/ai-content-detectors-explained/": [
+"242e196571",
+"2026-12-13"
+],
+"/es/blog/ai-content-disclosure-for-brands/": [
+"beb3a78fad",
+"2026-12-13"
+],
+"/es/blog/ai-email-copy-that-sounds-human/": [
+"51b66b5518",
+"2026-12-13"
 ],
 "/es/blog/audience-grounded-ai-content/": [
 "615dba9456",
 "2026-11-08"
+],
+"/es/blog/audiences-pushing-back-on-ai-content/": [
+"4bd1eeda00",
+"2026-12-13"
 ],
 "/es/blog/authenticity-outlasts-trends/": [
 "e6d8ac32d9",
@@ -115,6 +211,10 @@
 "dc53a3fe3d",
 "2026-11-08"
 ],
+"/es/blog/content-trends-2027/": [
+"7b3f0e0a50",
+"2026-12-13"
+],
 "/es/blog/few-shot-prompting-lessons-2020/": [
 "4a011433e9",
 "2026-11-08"
@@ -123,17 +223,33 @@
 "f18b359c56",
 "2026-11-08"
 ],
+"/es/blog/how-to-humanise-ai-content/": [
+"b0e8eea798",
+"2026-12-13"
+],
 "/es/blog/how-to-run-a-brand-voice-audit/": [
 "461052e5ae",
 "2026-11-08"
+],
+"/es/blog/how-to-use-chatgpt-for-marketing/": [
+"6efd35c705",
+"2026-12-13"
 ],
 "/es/blog/human-edited-content-at-scale/": [
 "0b07c4ff3d",
 "2026-11-08"
 ],
+"/es/blog/marketing-engineer-and-the-editor/": [
+"5685a21a01",
+"2026-12-13"
+],
 "/es/blog/prompt-library-governance/": [
 "fb3ae595de",
 "2026-11-08"
+],
+"/es/blog/prompt-templates-for-marketers/": [
+"88a8489a21",
+"2026-12-13"
 ],
 "/es/blog/why-ai-content-sounds-the-same/": [
 "374f5efe3e",
@@ -143,17 +259,37 @@
 "c9b5a1c81b",
 "2026-11-08"
 ],
+"/es/blog/writing-for-ai-search/": [
+"a3b70a68ba",
+"2026-12-13"
+],
 "/fil/": [
-"2eec7b2965",
-"2026-11-08"
+"b04d9ae707",
+"2026-12-13"
 ],
 "/fil/blog/": [
-"8ccaf9699b",
-"2026-11-08"
+"25705bc410",
+"2026-12-13"
+],
+"/fil/blog/ai-content-detectors-explained/": [
+"050df67378",
+"2026-12-13"
+],
+"/fil/blog/ai-content-disclosure-for-brands/": [
+"3864c59b87",
+"2026-12-13"
+],
+"/fil/blog/ai-email-copy-that-sounds-human/": [
+"33d8a77f01",
+"2026-12-13"
 ],
 "/fil/blog/audience-grounded-ai-content/": [
 "710ca77fc0",
 "2026-11-08"
+],
+"/fil/blog/audiences-pushing-back-on-ai-content/": [
+"0a359f2603",
+"2026-12-13"
 ],
 "/fil/blog/authenticity-outlasts-trends/": [
 "3ce1106353",
@@ -163,6 +299,10 @@
 "efe4d9a648",
 "2026-11-08"
 ],
+"/fil/blog/content-trends-2027/": [
+"958e19fc85",
+"2026-12-13"
+],
 "/fil/blog/few-shot-prompting-lessons-2020/": [
 "2734fc20bc",
 "2026-11-08"
@@ -171,17 +311,33 @@
 "6deb52a569",
 "2026-11-08"
 ],
+"/fil/blog/how-to-humanise-ai-content/": [
+"4b7f599aca",
+"2026-12-13"
+],
 "/fil/blog/how-to-run-a-brand-voice-audit/": [
 "a2d3ac88c7",
 "2026-11-08"
+],
+"/fil/blog/how-to-use-chatgpt-for-marketing/": [
+"3d2f84dc7c",
+"2026-12-13"
 ],
 "/fil/blog/human-edited-content-at-scale/": [
 "2d4d165678",
 "2026-11-08"
 ],
+"/fil/blog/marketing-engineer-and-the-editor/": [
+"6b31475d68",
+"2026-12-13"
+],
 "/fil/blog/prompt-library-governance/": [
 "ef73ff1fbe",
 "2026-11-08"
+],
+"/fil/blog/prompt-templates-for-marketers/": [
+"89ae4a50bd",
+"2026-12-13"
 ],
 "/fil/blog/why-ai-content-sounds-the-same/": [
 "9831063480",
@@ -191,17 +347,37 @@
 "6646c8e105",
 "2026-11-08"
 ],
+"/fil/blog/writing-for-ai-search/": [
+"a199ce2469",
+"2026-12-13"
+],
 "/fr/": [
-"d481724dcd",
-"2026-11-08"
+"01bbe2a2e3",
+"2026-12-13"
 ],
 "/fr/blog/": [
-"a95112c2ed",
-"2026-11-08"
+"bf2e4de932",
+"2026-12-13"
+],
+"/fr/blog/ai-content-detectors-explained/": [
+"513cc6c764",
+"2026-12-13"
+],
+"/fr/blog/ai-content-disclosure-for-brands/": [
+"f119d69a68",
+"2026-12-13"
+],
+"/fr/blog/ai-email-copy-that-sounds-human/": [
+"41acdf4fa5",
+"2026-12-13"
 ],
 "/fr/blog/audience-grounded-ai-content/": [
 "d5aa931d75",
 "2026-11-08"
+],
+"/fr/blog/audiences-pushing-back-on-ai-content/": [
+"a02fde6b60",
+"2026-12-13"
 ],
 "/fr/blog/authenticity-outlasts-trends/": [
 "3b22c3af27",
@@ -211,6 +387,10 @@
 "c7a33330f4",
 "2026-11-08"
 ],
+"/fr/blog/content-trends-2027/": [
+"157297bc54",
+"2026-12-13"
+],
 "/fr/blog/few-shot-prompting-lessons-2020/": [
 "e68348d90f",
 "2026-11-08"
@@ -219,17 +399,33 @@
 "9c369febea",
 "2026-11-08"
 ],
+"/fr/blog/how-to-humanise-ai-content/": [
+"f1cd6ff679",
+"2026-12-13"
+],
 "/fr/blog/how-to-run-a-brand-voice-audit/": [
 "47c5183160",
 "2026-11-08"
+],
+"/fr/blog/how-to-use-chatgpt-for-marketing/": [
+"db043a57b4",
+"2026-12-13"
 ],
 "/fr/blog/human-edited-content-at-scale/": [
 "3a96194ce3",
 "2026-11-08"
 ],
+"/fr/blog/marketing-engineer-and-the-editor/": [
+"2a5cfb7055",
+"2026-12-13"
+],
 "/fr/blog/prompt-library-governance/": [
 "d472b24808",
 "2026-11-08"
+],
+"/fr/blog/prompt-templates-for-marketers/": [
+"204d7f8970",
+"2026-12-13"
 ],
 "/fr/blog/why-ai-content-sounds-the-same/": [
 "d925fda5cf",
@@ -239,17 +435,37 @@
 "b5e12eaff9",
 "2026-11-08"
 ],
+"/fr/blog/writing-for-ai-search/": [
+"ef9e56325f",
+"2026-12-13"
+],
 "/hi/": [
-"b955c1fddd",
-"2026-11-08"
+"13a099c25c",
+"2026-12-13"
 ],
 "/hi/blog/": [
-"2cb5009f71",
-"2026-11-08"
+"37a78779bd",
+"2026-12-13"
+],
+"/hi/blog/ai-content-detectors-explained/": [
+"ed606caf36",
+"2026-12-13"
+],
+"/hi/blog/ai-content-disclosure-for-brands/": [
+"3acf775cb3",
+"2026-12-13"
+],
+"/hi/blog/ai-email-copy-that-sounds-human/": [
+"a7eb14d8f8",
+"2026-12-13"
 ],
 "/hi/blog/audience-grounded-ai-content/": [
 "87f5d1ac95",
 "2026-11-08"
+],
+"/hi/blog/audiences-pushing-back-on-ai-content/": [
+"dd95ef10ae",
+"2026-12-13"
 ],
 "/hi/blog/authenticity-outlasts-trends/": [
 "2eb2d590eb",
@@ -259,6 +475,10 @@
 "c826b038b8",
 "2026-11-08"
 ],
+"/hi/blog/content-trends-2027/": [
+"200eeedd30",
+"2026-12-13"
+],
 "/hi/blog/few-shot-prompting-lessons-2020/": [
 "917f0ff15c",
 "2026-11-08"
@@ -267,17 +487,33 @@
 "bc9c04be3c",
 "2026-11-08"
 ],
+"/hi/blog/how-to-humanise-ai-content/": [
+"37aedc045b",
+"2026-12-13"
+],
 "/hi/blog/how-to-run-a-brand-voice-audit/": [
 "2c33833e05",
 "2026-11-08"
+],
+"/hi/blog/how-to-use-chatgpt-for-marketing/": [
+"e0d5729d1f",
+"2026-12-13"
 ],
 "/hi/blog/human-edited-content-at-scale/": [
 "cb929085e3",
 "2026-11-08"
 ],
+"/hi/blog/marketing-engineer-and-the-editor/": [
+"dfac8c01fc",
+"2026-12-13"
+],
 "/hi/blog/prompt-library-governance/": [
 "61ebda547b",
 "2026-11-08"
+],
+"/hi/blog/prompt-templates-for-marketers/": [
+"6d7faf38c5",
+"2026-12-13"
 ],
 "/hi/blog/why-ai-content-sounds-the-same/": [
 "4df128f586",
@@ -287,17 +523,37 @@
 "cd140e4627",
 "2026-11-08"
 ],
+"/hi/blog/writing-for-ai-search/": [
+"c637c4bc8d",
+"2026-12-13"
+],
 "/id/": [
-"d7c1d11477",
-"2026-11-08"
+"e50a7ea3c8",
+"2026-12-13"
 ],
 "/id/blog/": [
-"44c6a676c6",
-"2026-11-08"
+"8b3c71c4f3",
+"2026-12-13"
+],
+"/id/blog/ai-content-detectors-explained/": [
+"51f3e2dfa1",
+"2026-12-13"
+],
+"/id/blog/ai-content-disclosure-for-brands/": [
+"9b79bcf37b",
+"2026-12-13"
+],
+"/id/blog/ai-email-copy-that-sounds-human/": [
+"1632b30e51",
+"2026-12-13"
 ],
 "/id/blog/audience-grounded-ai-content/": [
 "a59ccb95c2",
 "2026-11-08"
+],
+"/id/blog/audiences-pushing-back-on-ai-content/": [
+"e580bf4f1b",
+"2026-12-13"
 ],
 "/id/blog/authenticity-outlasts-trends/": [
 "190d6704e2",
@@ -307,6 +563,10 @@
 "f510929ed6",
 "2026-11-08"
 ],
+"/id/blog/content-trends-2027/": [
+"3748613954",
+"2026-12-13"
+],
 "/id/blog/few-shot-prompting-lessons-2020/": [
 "1ed34ffed4",
 "2026-11-08"
@@ -315,17 +575,33 @@
 "3baceca6de",
 "2026-11-08"
 ],
+"/id/blog/how-to-humanise-ai-content/": [
+"3a04d26629",
+"2026-12-13"
+],
 "/id/blog/how-to-run-a-brand-voice-audit/": [
 "d3de0667f0",
 "2026-11-08"
+],
+"/id/blog/how-to-use-chatgpt-for-marketing/": [
+"f9b4a8186b",
+"2026-12-13"
 ],
 "/id/blog/human-edited-content-at-scale/": [
 "d741bf36ea",
 "2026-11-08"
 ],
+"/id/blog/marketing-engineer-and-the-editor/": [
+"cb5f74de86",
+"2026-12-13"
+],
 "/id/blog/prompt-library-governance/": [
 "4ae372ea77",
 "2026-11-08"
+],
+"/id/blog/prompt-templates-for-marketers/": [
+"512a764410",
+"2026-12-13"
 ],
 "/id/blog/why-ai-content-sounds-the-same/": [
 "4c27df9cb9",
@@ -335,17 +611,37 @@
 "7f0fafe180",
 "2026-11-08"
 ],
+"/id/blog/writing-for-ai-search/": [
+"193789dc23",
+"2026-12-13"
+],
 "/ja/": [
-"392139a8ba",
-"2026-11-08"
+"e9f471dd0d",
+"2026-12-13"
 ],
 "/ja/blog/": [
-"dba3bf548c",
-"2026-11-08"
+"2f968af6b2",
+"2026-12-13"
+],
+"/ja/blog/ai-content-detectors-explained/": [
+"5d50f8c7a5",
+"2026-12-13"
+],
+"/ja/blog/ai-content-disclosure-for-brands/": [
+"1c3bd1cbf2",
+"2026-12-13"
+],
+"/ja/blog/ai-email-copy-that-sounds-human/": [
+"88ef3781af",
+"2026-12-13"
 ],
 "/ja/blog/audience-grounded-ai-content/": [
 "4a5b836770",
 "2026-11-08"
+],
+"/ja/blog/audiences-pushing-back-on-ai-content/": [
+"1f88470b2b",
+"2026-12-13"
 ],
 "/ja/blog/authenticity-outlasts-trends/": [
 "d84eeb0b6b",
@@ -355,6 +651,10 @@
 "11c38ad6ab",
 "2026-11-08"
 ],
+"/ja/blog/content-trends-2027/": [
+"3aa70a9a7c",
+"2026-12-13"
+],
 "/ja/blog/few-shot-prompting-lessons-2020/": [
 "31ed1dfd6b",
 "2026-11-08"
@@ -363,17 +663,33 @@
 "dde0912a43",
 "2026-11-08"
 ],
+"/ja/blog/how-to-humanise-ai-content/": [
+"72391d6cb9",
+"2026-12-13"
+],
 "/ja/blog/how-to-run-a-brand-voice-audit/": [
 "bf23a4edf4",
 "2026-11-08"
+],
+"/ja/blog/how-to-use-chatgpt-for-marketing/": [
+"b229bb2f1d",
+"2026-12-13"
 ],
 "/ja/blog/human-edited-content-at-scale/": [
 "d836e9d1fd",
 "2026-11-08"
 ],
+"/ja/blog/marketing-engineer-and-the-editor/": [
+"1cb73c4ef8",
+"2026-12-13"
+],
 "/ja/blog/prompt-library-governance/": [
 "30e60dad86",
 "2026-11-08"
+],
+"/ja/blog/prompt-templates-for-marketers/": [
+"5d1d3f5e67",
+"2026-12-13"
 ],
 "/ja/blog/why-ai-content-sounds-the-same/": [
 "7555f43008",
@@ -383,17 +699,37 @@
 "547bf3a465",
 "2026-11-08"
 ],
+"/ja/blog/writing-for-ai-search/": [
+"a2129c5546",
+"2026-12-13"
+],
 "/ko/": [
-"1a52539673",
-"2026-11-08"
+"a65f6862da",
+"2026-12-13"
 ],
 "/ko/blog/": [
-"0d6a201164",
-"2026-11-08"
+"cc84840071",
+"2026-12-13"
+],
+"/ko/blog/ai-content-detectors-explained/": [
+"8ba6811dd8",
+"2026-12-13"
+],
+"/ko/blog/ai-content-disclosure-for-brands/": [
+"98e347c05b",
+"2026-12-13"
+],
+"/ko/blog/ai-email-copy-that-sounds-human/": [
+"d048c75457",
+"2026-12-13"
 ],
 "/ko/blog/audience-grounded-ai-content/": [
 "b5c15e293e",
 "2026-11-08"
+],
+"/ko/blog/audiences-pushing-back-on-ai-content/": [
+"de839ea650",
+"2026-12-13"
 ],
 "/ko/blog/authenticity-outlasts-trends/": [
 "2248c700a3",
@@ -403,6 +739,10 @@
 "f55399c67e",
 "2026-11-08"
 ],
+"/ko/blog/content-trends-2027/": [
+"eb6c5909e6",
+"2026-12-13"
+],
 "/ko/blog/few-shot-prompting-lessons-2020/": [
 "369ca8e174",
 "2026-11-08"
@@ -411,17 +751,33 @@
 "f1658fef39",
 "2026-11-08"
 ],
+"/ko/blog/how-to-humanise-ai-content/": [
+"bc8031437e",
+"2026-12-13"
+],
 "/ko/blog/how-to-run-a-brand-voice-audit/": [
 "b8f44bdec8",
 "2026-11-08"
+],
+"/ko/blog/how-to-use-chatgpt-for-marketing/": [
+"7c00e38c07",
+"2026-12-13"
 ],
 "/ko/blog/human-edited-content-at-scale/": [
 "fdfc980d6b",
 "2026-11-08"
 ],
+"/ko/blog/marketing-engineer-and-the-editor/": [
+"ca9afb0fbb",
+"2026-12-13"
+],
 "/ko/blog/prompt-library-governance/": [
 "1ad02a4282",
 "2026-11-08"
+],
+"/ko/blog/prompt-templates-for-marketers/": [
+"923ef02bcc",
+"2026-12-13"
 ],
 "/ko/blog/why-ai-content-sounds-the-same/": [
 "f099eafa0e",
@@ -431,17 +787,37 @@
 "b70bb2e07b",
 "2026-11-08"
 ],
+"/ko/blog/writing-for-ai-search/": [
+"4e8bd1dd47",
+"2026-12-13"
+],
 "/ms/": [
-"9fdf30dd49",
-"2026-11-08"
+"02431615a2",
+"2026-12-13"
 ],
 "/ms/blog/": [
-"b43bb363cb",
-"2026-11-08"
+"83bfd0ec84",
+"2026-12-13"
+],
+"/ms/blog/ai-content-detectors-explained/": [
+"cc0dd17043",
+"2026-12-13"
+],
+"/ms/blog/ai-content-disclosure-for-brands/": [
+"ed79e71ff2",
+"2026-12-13"
+],
+"/ms/blog/ai-email-copy-that-sounds-human/": [
+"18f7066685",
+"2026-12-13"
 ],
 "/ms/blog/audience-grounded-ai-content/": [
 "87583ce276",
 "2026-11-08"
+],
+"/ms/blog/audiences-pushing-back-on-ai-content/": [
+"2de65977be",
+"2026-12-13"
 ],
 "/ms/blog/authenticity-outlasts-trends/": [
 "d575dd52ac",
@@ -451,6 +827,10 @@
 "91d99f5bf2",
 "2026-11-08"
 ],
+"/ms/blog/content-trends-2027/": [
+"574670deb8",
+"2026-12-13"
+],
 "/ms/blog/few-shot-prompting-lessons-2020/": [
 "ec675a3adb",
 "2026-11-08"
@@ -459,17 +839,33 @@
 "0904fd4008",
 "2026-11-08"
 ],
+"/ms/blog/how-to-humanise-ai-content/": [
+"0f3eff9d0c",
+"2026-12-13"
+],
 "/ms/blog/how-to-run-a-brand-voice-audit/": [
 "5f44cf2f07",
 "2026-11-08"
+],
+"/ms/blog/how-to-use-chatgpt-for-marketing/": [
+"cf8a0967bc",
+"2026-12-13"
 ],
 "/ms/blog/human-edited-content-at-scale/": [
 "9e52cf058d",
 "2026-11-08"
 ],
+"/ms/blog/marketing-engineer-and-the-editor/": [
+"296f25ea17",
+"2026-12-13"
+],
 "/ms/blog/prompt-library-governance/": [
 "f481598b59",
 "2026-11-08"
+],
+"/ms/blog/prompt-templates-for-marketers/": [
+"06e8ef8652",
+"2026-12-13"
 ],
 "/ms/blog/why-ai-content-sounds-the-same/": [
 "f8d8a44f7f",
@@ -479,17 +875,37 @@
 "e9bd389532",
 "2026-11-08"
 ],
+"/ms/blog/writing-for-ai-search/": [
+"f1e24789fe",
+"2026-12-13"
+],
 "/pt/": [
-"ff49e57f68",
-"2026-11-08"
+"918fb0562d",
+"2026-12-13"
 ],
 "/pt/blog/": [
-"bb8d2ba4c3",
-"2026-11-08"
+"9c5213beeb",
+"2026-12-13"
+],
+"/pt/blog/ai-content-detectors-explained/": [
+"27ed0b2544",
+"2026-12-13"
+],
+"/pt/blog/ai-content-disclosure-for-brands/": [
+"28cbd7a3aa",
+"2026-12-13"
+],
+"/pt/blog/ai-email-copy-that-sounds-human/": [
+"4381cb3ac8",
+"2026-12-13"
 ],
 "/pt/blog/audience-grounded-ai-content/": [
 "6875ee51a5",
 "2026-11-08"
+],
+"/pt/blog/audiences-pushing-back-on-ai-content/": [
+"18d9d6b253",
+"2026-12-13"
 ],
 "/pt/blog/authenticity-outlasts-trends/": [
 "b7df525af5",
@@ -499,6 +915,10 @@
 "5fd4165f0c",
 "2026-11-08"
 ],
+"/pt/blog/content-trends-2027/": [
+"57f5e0091f",
+"2026-12-13"
+],
 "/pt/blog/few-shot-prompting-lessons-2020/": [
 "e350aedb29",
 "2026-11-08"
@@ -507,17 +927,33 @@
 "2ce8a580ea",
 "2026-11-08"
 ],
+"/pt/blog/how-to-humanise-ai-content/": [
+"484708bd81",
+"2026-12-13"
+],
 "/pt/blog/how-to-run-a-brand-voice-audit/": [
 "33be0728f1",
 "2026-11-08"
+],
+"/pt/blog/how-to-use-chatgpt-for-marketing/": [
+"5a85655986",
+"2026-12-13"
 ],
 "/pt/blog/human-edited-content-at-scale/": [
 "0a4310046a",
 "2026-11-08"
 ],
+"/pt/blog/marketing-engineer-and-the-editor/": [
+"505fb44f0d",
+"2026-12-13"
+],
 "/pt/blog/prompt-library-governance/": [
 "8dc8b103e2",
 "2026-11-08"
+],
+"/pt/blog/prompt-templates-for-marketers/": [
+"c0ace80a2e",
+"2026-12-13"
 ],
 "/pt/blog/why-ai-content-sounds-the-same/": [
 "d8c406de0f",
@@ -527,17 +963,37 @@
 "f8ad07147e",
 "2026-11-08"
 ],
+"/pt/blog/writing-for-ai-search/": [
+"9ddd451d97",
+"2026-12-13"
+],
 "/ru/": [
-"96af745fd0",
-"2026-11-08"
+"2c61e99c7a",
+"2026-12-13"
 ],
 "/ru/blog/": [
-"3bd3d7dc15",
-"2026-11-08"
+"4756f02c32",
+"2026-12-13"
+],
+"/ru/blog/ai-content-detectors-explained/": [
+"83e6b5bf64",
+"2026-12-13"
+],
+"/ru/blog/ai-content-disclosure-for-brands/": [
+"ac9ae62be2",
+"2026-12-13"
+],
+"/ru/blog/ai-email-copy-that-sounds-human/": [
+"f9e4224857",
+"2026-12-13"
 ],
 "/ru/blog/audience-grounded-ai-content/": [
 "26c022a420",
 "2026-11-08"
+],
+"/ru/blog/audiences-pushing-back-on-ai-content/": [
+"b0020ab7e7",
+"2026-12-13"
 ],
 "/ru/blog/authenticity-outlasts-trends/": [
 "149d306efc",
@@ -547,6 +1003,10 @@
 "456c5d1511",
 "2026-11-08"
 ],
+"/ru/blog/content-trends-2027/": [
+"f3a1dfc543",
+"2026-12-13"
+],
 "/ru/blog/few-shot-prompting-lessons-2020/": [
 "8bff788b97",
 "2026-11-08"
@@ -555,17 +1015,33 @@
 "e11c45c4f8",
 "2026-11-08"
 ],
+"/ru/blog/how-to-humanise-ai-content/": [
+"3659dbf0cc",
+"2026-12-13"
+],
 "/ru/blog/how-to-run-a-brand-voice-audit/": [
 "610ece3f92",
 "2026-11-08"
+],
+"/ru/blog/how-to-use-chatgpt-for-marketing/": [
+"e95a694229",
+"2026-12-13"
 ],
 "/ru/blog/human-edited-content-at-scale/": [
 "5bba5070b4",
 "2026-11-08"
 ],
+"/ru/blog/marketing-engineer-and-the-editor/": [
+"ad1cb2df5c",
+"2026-12-13"
+],
 "/ru/blog/prompt-library-governance/": [
 "6b0ea7dedd",
 "2026-11-08"
+],
+"/ru/blog/prompt-templates-for-marketers/": [
+"a097b20b28",
+"2026-12-13"
 ],
 "/ru/blog/why-ai-content-sounds-the-same/": [
 "8b7e4fd7a1",
@@ -575,17 +1051,37 @@
 "056fcef61f",
 "2026-11-08"
 ],
+"/ru/blog/writing-for-ai-search/": [
+"3a53688d21",
+"2026-12-13"
+],
 "/th/": [
-"20c201251c",
-"2026-11-08"
+"aa27b03d67",
+"2026-12-13"
 ],
 "/th/blog/": [
-"f559779566",
-"2026-11-08"
+"19f9bb022c",
+"2026-12-13"
+],
+"/th/blog/ai-content-detectors-explained/": [
+"aed62499cd",
+"2026-12-13"
+],
+"/th/blog/ai-content-disclosure-for-brands/": [
+"fa7f35c95b",
+"2026-12-13"
+],
+"/th/blog/ai-email-copy-that-sounds-human/": [
+"9c1c6ea168",
+"2026-12-13"
 ],
 "/th/blog/audience-grounded-ai-content/": [
 "032d6e3d7a",
 "2026-11-08"
+],
+"/th/blog/audiences-pushing-back-on-ai-content/": [
+"d224782690",
+"2026-12-13"
 ],
 "/th/blog/authenticity-outlasts-trends/": [
 "1d9bef4182",
@@ -595,6 +1091,10 @@
 "1917875c33",
 "2026-11-08"
 ],
+"/th/blog/content-trends-2027/": [
+"7382ba9ec9",
+"2026-12-13"
+],
 "/th/blog/few-shot-prompting-lessons-2020/": [
 "32ef7ddf0d",
 "2026-11-08"
@@ -603,17 +1103,33 @@
 "25d686471e",
 "2026-11-08"
 ],
+"/th/blog/how-to-humanise-ai-content/": [
+"03402fae97",
+"2026-12-13"
+],
 "/th/blog/how-to-run-a-brand-voice-audit/": [
 "47212320ad",
 "2026-11-08"
+],
+"/th/blog/how-to-use-chatgpt-for-marketing/": [
+"7c5165953f",
+"2026-12-13"
 ],
 "/th/blog/human-edited-content-at-scale/": [
 "b7feb41d30",
 "2026-11-08"
 ],
+"/th/blog/marketing-engineer-and-the-editor/": [
+"acfb6fd19e",
+"2026-12-13"
+],
 "/th/blog/prompt-library-governance/": [
 "fa2cd24b23",
 "2026-11-08"
+],
+"/th/blog/prompt-templates-for-marketers/": [
+"a50a8a5d09",
+"2026-12-13"
 ],
 "/th/blog/why-ai-content-sounds-the-same/": [
 "85fa8f0811",
@@ -623,17 +1139,37 @@
 "1e0431d568",
 "2026-11-08"
 ],
+"/th/blog/writing-for-ai-search/": [
+"1b5b9f4003",
+"2026-12-13"
+],
 "/vi/": [
-"1b6f349528",
-"2026-11-08"
+"953e917eb3",
+"2026-12-13"
 ],
 "/vi/blog/": [
-"aa5951dbc6",
-"2026-11-08"
+"ae40c1d56d",
+"2026-12-13"
+],
+"/vi/blog/ai-content-detectors-explained/": [
+"a5a5da4a18",
+"2026-12-13"
+],
+"/vi/blog/ai-content-disclosure-for-brands/": [
+"1c28839eb7",
+"2026-12-13"
+],
+"/vi/blog/ai-email-copy-that-sounds-human/": [
+"f138c26024",
+"2026-12-13"
 ],
 "/vi/blog/audience-grounded-ai-content/": [
 "f93c599bdd",
 "2026-11-08"
+],
+"/vi/blog/audiences-pushing-back-on-ai-content/": [
+"fac415c611",
+"2026-12-13"
 ],
 "/vi/blog/authenticity-outlasts-trends/": [
 "f6078f497d",
@@ -643,6 +1179,10 @@
 "41b989bb24",
 "2026-11-08"
 ],
+"/vi/blog/content-trends-2027/": [
+"db373fdffb",
+"2026-12-13"
+],
 "/vi/blog/few-shot-prompting-lessons-2020/": [
 "245168e02f",
 "2026-11-08"
@@ -651,17 +1191,33 @@
 "28841a1a52",
 "2026-11-08"
 ],
+"/vi/blog/how-to-humanise-ai-content/": [
+"cd9b747f18",
+"2026-12-13"
+],
 "/vi/blog/how-to-run-a-brand-voice-audit/": [
 "eb0356273f",
 "2026-11-08"
+],
+"/vi/blog/how-to-use-chatgpt-for-marketing/": [
+"d59b3bf02d",
+"2026-12-13"
 ],
 "/vi/blog/human-edited-content-at-scale/": [
 "ee84752ab6",
 "2026-11-08"
 ],
+"/vi/blog/marketing-engineer-and-the-editor/": [
+"2f152f6e95",
+"2026-12-13"
+],
 "/vi/blog/prompt-library-governance/": [
 "8eb914df2d",
 "2026-11-08"
+],
+"/vi/blog/prompt-templates-for-marketers/": [
+"b92cb70f9b",
+"2026-12-13"
 ],
 "/vi/blog/why-ai-content-sounds-the-same/": [
 "717641a768",
@@ -671,17 +1227,37 @@
 "e45903551d",
 "2026-11-08"
 ],
+"/vi/blog/writing-for-ai-search/": [
+"7f3e6790f3",
+"2026-12-13"
+],
 "/zh-hans/": [
-"e632dc16bf",
-"2026-11-08"
+"39ffb810e4",
+"2026-12-13"
 ],
 "/zh-hans/blog/": [
-"d17d2f8f09",
-"2026-11-08"
+"9d3b90076a",
+"2026-12-13"
+],
+"/zh-hans/blog/ai-content-detectors-explained/": [
+"c3428b655c",
+"2026-12-13"
+],
+"/zh-hans/blog/ai-content-disclosure-for-brands/": [
+"e3a5ab842a",
+"2026-12-13"
+],
+"/zh-hans/blog/ai-email-copy-that-sounds-human/": [
+"cfdae3c9b3",
+"2026-12-13"
 ],
 "/zh-hans/blog/audience-grounded-ai-content/": [
 "87de58747a",
 "2026-11-08"
+],
+"/zh-hans/blog/audiences-pushing-back-on-ai-content/": [
+"d9ad4d647c",
+"2026-12-13"
 ],
 "/zh-hans/blog/authenticity-outlasts-trends/": [
 "994b2204ed",
@@ -691,6 +1267,10 @@
 "eb9ee5682a",
 "2026-11-08"
 ],
+"/zh-hans/blog/content-trends-2027/": [
+"f2f4cfa322",
+"2026-12-13"
+],
 "/zh-hans/blog/few-shot-prompting-lessons-2020/": [
 "448a8985bc",
 "2026-11-08"
@@ -699,17 +1279,33 @@
 "dafd49b32d",
 "2026-11-08"
 ],
+"/zh-hans/blog/how-to-humanise-ai-content/": [
+"7682b562c9",
+"2026-12-13"
+],
 "/zh-hans/blog/how-to-run-a-brand-voice-audit/": [
 "58730a5dea",
 "2026-11-08"
+],
+"/zh-hans/blog/how-to-use-chatgpt-for-marketing/": [
+"9011f9a61d",
+"2026-12-13"
 ],
 "/zh-hans/blog/human-edited-content-at-scale/": [
 "bee564cfc8",
 "2026-11-08"
 ],
+"/zh-hans/blog/marketing-engineer-and-the-editor/": [
+"3a6c3dcddb",
+"2026-12-13"
+],
 "/zh-hans/blog/prompt-library-governance/": [
 "36fba00678",
 "2026-11-08"
+],
+"/zh-hans/blog/prompt-templates-for-marketers/": [
+"3270a5d7e0",
+"2026-12-13"
 ],
 "/zh-hans/blog/why-ai-content-sounds-the-same/": [
 "e6ad0235ec",
@@ -719,17 +1315,37 @@
 "f6071ba228",
 "2026-11-08"
 ],
+"/zh-hans/blog/writing-for-ai-search/": [
+"5589432f99",
+"2026-12-13"
+],
 "/zh-hant/": [
-"198b4b67cd",
-"2026-11-08"
+"c04b83655b",
+"2026-12-13"
 ],
 "/zh-hant/blog/": [
-"a960d99402",
-"2026-11-08"
+"2cda3117b8",
+"2026-12-13"
+],
+"/zh-hant/blog/ai-content-detectors-explained/": [
+"4a941d9b09",
+"2026-12-13"
+],
+"/zh-hant/blog/ai-content-disclosure-for-brands/": [
+"c7ca9086f6",
+"2026-12-13"
+],
+"/zh-hant/blog/ai-email-copy-that-sounds-human/": [
+"8441f11bbb",
+"2026-12-13"
 ],
 "/zh-hant/blog/audience-grounded-ai-content/": [
 "4af55930d0",
 "2026-11-08"
+],
+"/zh-hant/blog/audiences-pushing-back-on-ai-content/": [
+"f04f747730",
+"2026-12-13"
 ],
 "/zh-hant/blog/authenticity-outlasts-trends/": [
 "7868bd2f85",
@@ -739,6 +1355,10 @@
 "cf0ccb1808",
 "2026-11-08"
 ],
+"/zh-hant/blog/content-trends-2027/": [
+"019919612d",
+"2026-12-13"
+],
 "/zh-hant/blog/few-shot-prompting-lessons-2020/": [
 "f60a70c240",
 "2026-11-08"
@@ -747,17 +1367,33 @@
 "3575360def",
 "2026-11-08"
 ],
+"/zh-hant/blog/how-to-humanise-ai-content/": [
+"8dd6d4e9c4",
+"2026-12-13"
+],
 "/zh-hant/blog/how-to-run-a-brand-voice-audit/": [
 "f2af987e25",
 "2026-11-08"
+],
+"/zh-hant/blog/how-to-use-chatgpt-for-marketing/": [
+"6caa59ca15",
+"2026-12-13"
 ],
 "/zh-hant/blog/human-edited-content-at-scale/": [
 "ecb8a8d6fc",
 "2026-11-08"
 ],
+"/zh-hant/blog/marketing-engineer-and-the-editor/": [
+"983cdfaebf",
+"2026-12-13"
+],
 "/zh-hant/blog/prompt-library-governance/": [
 "b53a6aec8e",
 "2026-11-08"
+],
+"/zh-hant/blog/prompt-templates-for-marketers/": [
+"c57e3dc848",
+"2026-12-13"
 ],
 "/zh-hant/blog/why-ai-content-sounds-the-same/": [
 "887fcc8139",
@@ -766,5 +1402,9 @@
 "/zh-hant/blog/why-ai-drafts-need-heavy-editing/": [
 "426fba633d",
 "2026-11-08"
+],
+"/zh-hant/blog/writing-for-ai-search/": [
+"21da4e0bc8",
+"2026-12-13"
 ]
 }

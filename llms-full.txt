@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://gpt3.marketing/): GPT3 Marketing is a generative-AI content consultancy est. 2020: brand voice systems, prompt libraries and human-edited content, grounded by SOMIN.
-- [Blog](https://gpt3.marketing/blog/): ten articles
+- [Blog](https://gpt3.marketing/blog/): twenty articles
 - [Brand guidelines](https://gpt3.marketing/brand/)
 
 ## Articles
+- [How to humanise AI content without pretending you did not use AI](https://gpt3.marketing/blog/how-to-humanise-ai-content/): Searches to humanise AI content rose about 200% this quarter. Why rewriting tools miss the point, what actually makes AI-assisted content read as human, and an editing routine that works.
+- [AI content detectors: what they catch, what they miss and why it matters less than you think](https://gpt3.marketing/blog/ai-content-detectors-explained/): Searches for AI content detectors rose about 60% this quarter. How detectors work, why they produce false positives and negatives, and what marketing teams should measure instead.
+- [How to use ChatGPT for marketing: seven jobs it does well and four to keep human](https://gpt3.marketing/blog/how-to-use-chatgpt-for-marketing/): Searches on how to use ChatGPT for marketing rose about 80% this quarter. Seven marketing jobs where a chat assistant saves real time, four where it should not be trusted alone, and how to brief it.
+- [Why audiences are pushing back on AI content, and what brands should do](https://gpt3.marketing/blog/audiences-pushing-back-on-ai-content/): Searches on how to remove AI content from Instagram rose about 700% this quarter. Why audiences are tiring of generic AI content, what they still welcome, and how brands can stay on the right side of the line.
+- [AI-written email copy: keeping newsletters human in 2027](https://gpt3.marketing/blog/ai-email-copy-that-sounds-human/): Searches for email marketing trends rose about 250% this quarter, and 'what is EDM' was a breakout search in Singapore. How to use AI in email without every newsletter sounding like a template.
+- [Prompt templates for marketers: briefs, not magic words](https://gpt3.marketing/blog/prompt-templates-for-marketers/): Searches on how to use ChatGPT for marketing rose about 80% this quarter. Why prompt templates work when they are really briefs, five templates marketing teams can adapt, and how to keep them current.
+- [AI disclosure for brands: when and how to say you used AI](https://gpt3.marketing/blog/ai-content-disclosure-for-brands/): As audiences push back on AI content, more brands are asking when to disclose AI use. A practical guide to what to label, what platforms require, and how to say it without sounding defensive.
+- [Content trends for 2027: what generative AI changed in a year](https://gpt3.marketing/blog/content-trends-2027/): Searches for new trends in digital marketing rise every December, up about 180% this year. Five content shifts generative AI drove in 2026, and what content teams should plan for in 2027.
+- [Writing for AI search: content that assistants quote](https://gpt3.marketing/blog/writing-for-ai-search/): Searches about AI search visibility rose more than tenfold this quarter. How AI assistants choose what to quote, how to structure content they can use, and why voice still matters when the reader is a machine first.
+- [The marketing engineer and the editor: who owns AI content quality?](https://gpt3.marketing/blog/marketing-engineer-and-the-editor/): Searches about the marketing engineer job title rose more than tenfold this quarter. How the new technical role and the editor divide responsibility for AI content, and where quality falls through the gaps.
 - [What few-shot prompting in 2020 still teaches content teams](https://gpt3.marketing/blog/few-shot-prompting-lessons-2020/): GPT-3 forced writers to teach by example. Those few-shot habits remain the best defence against generic AI content in 2026.
 - [Why AI content all sounds the same, and how to escape it](https://gpt3.marketing/blog/why-ai-content-sounds-the-same/): Generic AI copy comes from averaged inputs, not bad models. How to diagnose sameness and rebuild a voice your audience recognises.
 - [How to build a brand voice system that AI can follow](https://gpt3.marketing/blog/brand-voice-system-for-ai/): A brand voice system for the AI era: principles, vocabulary, examples and model-ready instructions your writers and models both use.
@@ -51,6 +61,404 @@
 
 
 # Full articles
+
+
+# How to humanise AI content without pretending you did not use AI
+URL: https://gpt3.marketing/blog/how-to-humanise-ai-content/ · Published 2026-12-13
+
+AI content reads as human when it contains things only a person could add: a specific opinion, first-hand detail, real audience language and a reason to exist. Rewriting tools that swap words to fool detectors change the surface and leave the emptiness. To humanise AI content, start from a real point of view and evidence, use the model for structure and speed, then edit for specificity, voice and cuts.
+
+## What is the signal?
+
+On Google Trends, searches for "humanize ai content" rose about 200% this quarter, and searches for AI content detectors kept climbing. Many of those searchers want a tool that makes generated text pass as written by a person. That is the wrong problem to solve.
+
+## Why do rewriting tools miss the point?
+
+They change words, sentence length and punctuation so a detector scores the text as human. Readers do not run detectors. They notice when a piece says nothing new, could come from any brand and never takes a position. A rewritten empty draft is still empty.
+
+> Readers do not ask whether a machine wrote it. They ask whether anyone meant it.
+
+## What actually makes content read as human?
+
+- **A point of view:** one clear claim the writer is willing to defend.
+
+- **First-hand detail:** a number, a scene or a mistake from your own work.
+
+- **Audience language:** the words customers really use, taken from listening data and reviews.
+
+- **Cuts:** removing the safe filler models add, such as tidy morals and three-item lists.
+
+## What does a worked example look like?
+
+An illustrative skincare brand ran its AI blog drafts through a rewriting tool and still saw readers leave in seconds. It changed the process instead: each piece started from a question customers asked in reviews, a dermatologist added one opinion the brand would stand behind, and an editor cut a third of every draft. Time on page roughly doubled, and the posts stopped sounding like everyone else's.
+
+## What editing routine works?
+
+Read the draft and underline every sentence any competitor could publish. Replace or delete each one. Add one specific detail per section. Read it aloud. Our guides on [why AI drafts need heavy editing](https://gpt3.marketing/blog/why-ai-drafts-need-heavy-editing/) and [why AI content sounds the same](https://gpt3.marketing/blog/why-ai-content-sounds-the-same/) go deeper, and [SOMIN](https://somin.ai/somin-for-brands/) supplies the audience language to start from.
+
+## FAQ
+
+- **What does it mean to humanise AI content?** Editing AI-assisted content so it carries a real point of view, specific detail and the audience's own language, rather than generic phrasing.
+- **Do AI humaniser tools work?** They can change how detectors score text, but they do not add meaning, so readers still notice empty or generic content.
+- **How much should I edit an AI draft?** Enough that every section contains something only your team could have written. Cutting a third of a draft is common.
+
+
+# AI content detectors: what they catch, what they miss and why it matters less than you think
+URL: https://gpt3.marketing/blog/ai-content-detectors-explained/ · Published 2026-12-13
+
+AI content detectors estimate how statistically predictable a text is and guess whether a model wrote it. They are unreliable in both directions: they can flag human writing, especially plain or non-native English, and miss edited AI text. For marketing teams, detector scores are a poor quality measure. Judge content on whether it is accurate, specific, on brand and useful to the reader.
+
+## What is the signal?
+
+Searches for "ai content detector" rose about 60% on Google Trends this quarter, alongside fast-growing searches about humanising AI text. Teams are worried about being caught. The better question is whether the content is any good.
+
+## How do detectors work?
+
+Most look at how predictable each word is given the words before it, and how much that predictability varies across a text. Very even, very likely word choices suggest a model. It is a statistical guess, not a fingerprint.
+
+## Why do they get it wrong?
+
+- **False positives:** simple, formal or non-native writing can look predictable and be flagged.
+
+- **False negatives:** AI text that has been edited or paraphrased often passes.
+
+- **Drift:** each new model writes differently, and detectors lag behind.
+
+> A detector score tells you how a text was written. It does not tell you whether it was worth writing.
+
+## What does a worked example look like?
+
+An illustrative agency ran every article through a detector before publishing and rewrote anything scoring above a threshold. Writers began padding sentences to lower scores, and readability fell. When the team replaced the detector check with an editorial checklist covering accuracy, a clear point and audience language, the pieces got shorter, scored no worse on detectors and kept readers longer.
+
+## What should teams measure instead?
+
+Accuracy, distinctiveness and reader response. Run the logo swap test from [why AI content sounds the same](https://gpt3.marketing/blog/why-ai-content-sounds-the-same/), and set up clear human editing roles as in [human-edited content at scale](https://gpt3.marketing/blog/human-edited-content-at-scale/). If you disclose AI use, do it honestly, as we cover in [AI disclosure for brands](https://gpt3.marketing/blog/ai-content-disclosure-for-brands/).
+
+## FAQ
+
+- **Are AI content detectors accurate?** Not reliably. They can flag human writing and miss edited AI text, so their scores should not be treated as proof.
+- **Does Google penalise AI-written content?** Google has said it focuses on whether content is helpful and original, not on how it was produced. Low-value content is the risk, however it was made.
+- **Should marketing teams use AI detectors?** They are a weak quality check. An editorial checklist for accuracy, specificity and brand voice is more useful.
+
+
+# How to use ChatGPT for marketing: seven jobs it does well and four to keep human
+URL: https://gpt3.marketing/blog/how-to-use-chatgpt-for-marketing/ · Published 2026-12-13
+
+ChatGPT is most useful in marketing for jobs where speed matters and a person checks the result: first drafts, variations, summaries, outlines, repurposing, research questions and tidying data. It should not be trusted alone with facts and claims, brand positioning, sensitive customer messages or anything legal. Brief it like a new colleague: goal, audience, examples, constraints and the format you want back.
+
+## What is the signal?
+
+Searches for "how to use chatgpt for marketing" rose about 80% on Google Trends this quarter. Three years after chat assistants went mainstream, many marketers still use them as a slightly faster search box. The gains come from giving them the right jobs.
+
+## Which seven jobs does it do well?
+
+- **First drafts:** a starting structure an editor can reshape.
+
+- **Variations:** ten headlines or subject lines to choose from.
+
+- **Summaries:** condensing reports, calls and reviews.
+
+- **Outlines:** structuring an article, deck or brief.
+
+- **Repurposing:** turning one piece into posts, emails and scripts.
+
+- **Research questions:** listing what to find out before a project.
+
+- **Tidying:** cleaning lists, tagging feedback and formatting tables.
+
+## Which four should stay human?
+
+Facts and claims, which models can invent with confidence. Positioning, which needs judgement about the market. Sensitive messages to customers. Anything legal or regulated. We explain how editing fits in [why AI drafts need heavy editing](https://gpt3.marketing/blog/why-ai-drafts-need-heavy-editing/).
+
+> Treat the assistant as a fast junior colleague: brilliant at volume, never the final word.
+
+## What does a worked example look like?
+
+An illustrative B2B team used ChatGPT to turn each webinar transcript into a summary, five social posts and an email. A marketer checked facts and rewrote the openings in house voice. What used to take a day took about two hours, and the posts used the exact phrases customers had used in the Q&A.
+
+## How should you brief it?
+
+Goal, audience, two good examples, what to avoid and the format you want back. Save briefs that work in a shared library, as in [prompt library governance](https://gpt3.marketing/blog/prompt-library-governance/), and see our [prompt templates for marketers](https://gpt3.marketing/blog/prompt-templates-for-marketers/).
+
+## FAQ
+
+- **What can ChatGPT do for marketing?** Draft, vary, summarise, outline and repurpose content, and tidy data, with a person checking the output.
+- **Can ChatGPT write marketing copy on its own?** It can produce usable drafts, but facts, claims and brand voice need human editing before anything is published.
+- **How do I write a good ChatGPT prompt for marketing?** Give it the goal, the audience, examples of good work, things to avoid and the format you want back.
+
+
+# Why audiences are pushing back on AI content, and what brands should do
+URL: https://gpt3.marketing/blog/audiences-pushing-back-on-ai-content/ · Published 2026-12-13
+
+Audiences are pushing back on AI content that is generic, misleading or made to fill feeds, not on AI itself. People still welcome content that is useful, specific and honest about what it is. Brands should use AI to help make better content rather than more of it, keep real people and real evidence visible, and be clear when imagery is generated.
+
+## What is the signal?
+
+On Google Trends, searches for how to remove AI content from Instagram rose about 700% this quarter. In Singapore, searches on how to get rid of AI Overviews rose about 650%. People are actively looking for ways to see less machine-made content.
+
+## What are they pushing back on?
+
+- **Volume:** feeds filled with posts that exist only to post.
+
+- **Fakery:** generated people, places and results presented as real.
+
+- **Sameness:** the same openings, lists and morals everywhere.
+
+## What do they still welcome?
+
+Content that solves a problem, shows something real or says something new. Our listening keeps finding the same tension: people want brands to be useful and human, and they notice when a post was made for the algorithm rather than for them. We cover the root cause in [why AI content sounds the same](https://gpt3.marketing/blog/why-ai-content-sounds-the-same/).
+
+> The backlash is not against the tool. It is against content nobody needed.
+
+## What does a worked example look like?
+
+An illustrative food brand had tripled its posting rate with AI and watched engagement per post fall by half. It cut back to three posts a week, each built around a real customer recipe or question, with AI used for captions and resizing. Total engagement recovered within two months, on a third of the volume.
+
+## What should brands do?
+
+Post less and better. Keep real people and real proof visible. Label generated imagery where it could be mistaken for real, as in [AI disclosure for brands](https://gpt3.marketing/blog/ai-content-disclosure-for-brands/). Ground content in what audiences say, as in [audience-grounded AI content](https://gpt3.marketing/blog/audience-grounded-ai-content/). Our sister consultancy [Mindfuse](https://mindfuse.sg/) studies how Singapore audiences are responding.
+
+## FAQ
+
+- **Are people tired of AI-generated content?** Many are tired of generic or misleading AI content. Useful, specific and honest content is still welcome, whatever tools helped make it.
+- **Should brands stop using AI for social media?** No, but they should use it to make better content rather than more of it, and keep real people and evidence visible.
+- **Does AI content perform worse on social media?** Generic AI content often earns less engagement per post. Content grounded in real audience questions tends to do better.
+
+
+# AI-written email copy: keeping newsletters human in 2027
+URL: https://gpt3.marketing/blog/ai-email-copy-that-sounds-human/ · Published 2026-12-13
+
+Use AI in email for the work around the words: subject line variations, segment-specific versions, summaries of long updates and plain-text checks. Keep the opening, the main point and the sign-off human, written in a recognisable voice by a named sender. Readers open emails from people they trust, and generic AI copy wears that trust down quickly.
+
+## What is the signal?
+
+On Google Trends, searches for "email marketing trends" rose about 250% this quarter, and in Singapore "what is EDM", the local term for marketing email, was a breakout search. As social reach gets harder, inboxes matter again, and so does what lands in them.
+
+## What should AI do in email?
+
+- **Subject line variations:** many options to test, filtered by a person.
+
+- **Segment versions:** adapting one email for different customer groups.
+
+- **Summaries:** condensing long updates into scannable sections.
+
+- **Checks:** spotting broken links, missing alt text and unclear calls to action.
+
+## What should stay human?
+
+The opening line, the one thing the email is about, and the sign-off. These are where voice lives. A newsletter from a named person with a clear opinion is something readers look for; a templated update is something they archive. We describe how to codify voice in [a brand voice system AI can follow](https://gpt3.marketing/blog/brand-voice-system-for-ai/).
+
+> People open emails from someone, not from something.
+
+## What does a worked example look like?
+
+An illustrative software company had moved its newsletter fully to AI drafts, and open rates drifted down for months. It brought back a short personal opening from its head of product, kept AI for the product update summaries and subject line tests, and added one customer story per issue. Open and reply rates recovered, and replies started quoting the opening paragraph.
+
+## How do you keep it consistent?
+
+Write the voice rules down, keep a library of approved openings and closings, and review a sample each month as in [a brand voice audit](https://gpt3.marketing/blog/how-to-run-a-brand-voice-audit/). For the commercial case for email versus paid, see our sister studio [FMedia](https://fmedia.marketing/).
+
+## FAQ
+
+- **Can AI write marketing emails?** It can draft and vary them, but the opening, main point and sign-off work best written by a person in a recognisable voice.
+- **What is EDM in email marketing?** EDM stands for electronic direct mail, a term used in Singapore and other markets for marketing emails sent to subscribers.
+- **Are AI subject lines effective?** They are a good way to generate options to test. A person should choose and check them, and results should be measured over time.
+
+
+# Prompt templates for marketers: briefs, not magic words
+URL: https://gpt3.marketing/blog/prompt-templates-for-marketers/ · Published 2026-12-13
+
+Good prompt templates for marketers are short briefs, not clever phrases. Each names the goal, the audience, the source material, the constraints, an example of good output and the format to return. Five templates cover most work: a content brief, a variation set, a summary, a repurposing plan and a review checklist. Version them, note who owns each one, and retire any that stop producing usable drafts.
+
+## What is the signal?
+
+Searches on how to use ChatGPT for marketing rose about 80% on Google Trends this quarter, and searches about the marketing engineer role grew more than tenfold. Teams want repeatable ways of working with AI, not one-off tricks.
+
+## Why do templates work?
+
+Because they force the thinking a good brief needs. The magic is not in the wording; it is in making someone write down the audience, the goal and what good looks like. We saw the same in 2020, as described in [what few-shot prompting still teaches](https://gpt3.marketing/blog/few-shot-prompting-lessons-2020/): examples beat instructions.
+
+## Which five templates cover most work?
+
+- **Content brief:** goal, audience, angle, sources, length and voice notes.
+
+- **Variation set:** one idea, many versions, with rules on what may change.
+
+- **Summary:** source, reader, length and what to leave out.
+
+- **Repurposing plan:** one source piece into channel-specific formats.
+
+- **Review checklist:** facts, claims, voice and audience language to check.
+
+> A good prompt is a good brief that happens to be read by a machine.
+
+## What does a worked example look like?
+
+An illustrative retail team had dozens of personal prompts saved across chat histories, and output quality varied by person. It merged them into five shared templates with one example each and an owner. New starters produced usable drafts in their first week, and editors spent less time fixing tone.
+
+## How do you keep templates current?
+
+Version them, record what changed and why, and review them when models or brand guidelines change. Our guide to [prompt library governance](https://gpt3.marketing/blog/prompt-library-governance/) covers the process, and [AgentC](https://agentc.marketing/) writes about briefing AI agents.
+
+## FAQ
+
+- **What is a prompt template?** A reusable brief for an AI model that sets out the goal, audience, sources, constraints, an example and the format to return.
+- **Do I need prompt engineering skills to use templates?** No. Templates work because they capture good briefing habits. Clear thinking matters more than special wording.
+- **How often should prompt templates be updated?** Review them when models, brand guidelines or results change, and retire any that stop producing usable drafts.
+
+
+# AI disclosure for brands: when and how to say you used AI
+URL: https://gpt3.marketing/blog/ai-content-disclosure-for-brands/ · Published 2026-12-13
+
+Brands should disclose AI use wherever an audience could be misled: generated images or video of realistic people, places or results, synthetic voices, and content presented as personal experience. Platform rules and local advertising rules may also require labels. Routine help such as drafting, editing or resizing usually needs no label. When you disclose, say it plainly and say what a human did.
+
+## What is the signal?
+
+Searches for removing AI content from social feeds rose about 700% this quarter, and scam-related searches trended in Singapore. Audiences want to know what is real. Brands that are clear about AI use keep trust; brands that are caught out lose it.
+
+## What should be labelled?
+
+- **Realistic generated imagery:** people, places, products or results that never existed.
+
+- **Synthetic voices and faces:** anything that sounds or looks like a real person.
+
+- **Personal claims:** testimonials or first-person stories that were generated.
+
+## What usually needs no label?
+
+Drafting help, editing, translation checks, resizing and background clean-up, as long as the result is accurate. The test is simple: would a reasonable reader feel misled if they knew?
+
+> Disclose wherever silence would mislead. Explain what the humans did.
+
+## What does a worked example look like?
+
+An illustrative travel brand used generated images of resort scenes in ads without labels. Comments pointed out that the pool did not exist, and screenshots spread. It replaced the ads with real photography, labelled the AI-assisted illustrations it kept, and added a short note on its site explaining how it uses AI. Complaints stopped, and the note became one of its most visited pages.
+
+## How should you say it?
+
+Plainly, near the content, without apology: "Illustration created with AI, reviewed by our team." Follow each platform's labelling rules and the advertising rules in your market. For the editorial side, see [human-edited content at scale](https://gpt3.marketing/blog/human-edited-content-at-scale/); for why audiences care, see [why audiences are pushing back](https://gpt3.marketing/blog/audiences-pushing-back-on-ai-content/). [SOMIN case studies](https://somin.ai/cases-ai-marketing-strategy/) show audience-led work in practice.
+
+## FAQ
+
+- **Do brands have to disclose AI-generated content?** Platform rules and some advertising rules require labels for realistic AI imagery and synthetic media. Check the rules for each platform and market.
+- **Does disclosing AI use hurt engagement?** Clear, matter-of-fact disclosure rarely hurts. Being found out after the fact does far more damage to trust.
+- **Should AI-assisted blog posts be labelled?** Usually not if a person wrote, edited and stands behind the content. Label when content could mislead readers about who or what is real.
+
+
+# Content trends for 2027: what generative AI changed in a year
+URL: https://gpt3.marketing/blog/content-trends-2027/ · Published 2026-12-13
+
+Generative AI changed five things about content in 2026: volume became cheap, so distinctiveness became scarce; audiences grew wary of generic AI output; AI assistants became a place where people discover brands; email and owned channels regained value; and content operations became a role in their own right. For 2027, plan fewer, more specific pieces, grounded in audience evidence and written to be quoted.
+
+## What is the signal?
+
+Every December, searches for "new trends in digital marketing" rise as teams plan the year. This year they rose about 180% on Google Trends, alongside searches about AI search visibility that grew more than tenfold and searches about removing AI content from feeds that rose about 700%.
+
+## Which five shifts happened in 2026?
+
+- **Volume got cheap:** anyone can publish daily, so distinctiveness became the scarce asset.
+
+- **Audiences grew wary:** generic AI output is easier to spot and skip.
+
+- **Assistants became a channel:** people ask AI tools before they search.
+
+- **Owned channels came back:** email and communities matter more as reach gets harder.
+
+- **Content became operations:** prompts, libraries and review loops need owners.
+
+> In a year of infinite content, the scarce thing is a reason to read yours.
+
+## What does a worked example look like?
+
+An illustrative consumer brand planned 2026 around daily AI-assisted posts and finished the year with more content and less attention. For 2027 it planned one substantial piece a week, built on a question its audience asked, edited by a person and structured so assistants could quote it. Early tests showed fewer posts reaching more people.
+
+## What should teams plan for 2027?
+
+Fewer, more specific pieces; a codified voice, as in [a brand voice system](https://gpt3.marketing/blog/brand-voice-system-for-ai/); writing for AI answers, as in [writing for AI search](https://gpt3.marketing/blog/writing-for-ai-search/); and a lasting narrative over trend-chasing, as in [authenticity outlasts trends](https://gpt3.marketing/blog/authenticity-outlasts-trends/). Our sister community [Marketing Mondays](https://mondays.marketing/) shares December signals for Q1 planning.
+
+## FAQ
+
+- **What are the content marketing trends for 2027?** Fewer, more distinctive pieces, wariness of generic AI content, AI assistants as a discovery channel, a return to owned channels and content operations as a defined role.
+- **Is AI content still worth producing in 2027?** Yes, when it is grounded in audience evidence and edited by people. Volume alone no longer earns attention.
+- **How should content teams plan for AI search?** Publish clear, specific, well-structured pieces that answer real questions, so assistants can find and quote them.
+
+
+# Writing for AI search: content that assistants quote
+URL: https://gpt3.marketing/blog/writing-for-ai-search/ · Published 2026-12-13
+
+AI assistants quote content that answers a question directly, states facts clearly, is consistent with other sources and comes from a site they can trust. To write for AI search, lead with a plain answer, use question-shaped headings, keep facts specific and current, and say things in your own voice so the quote carries your brand. Content written only to be scraped rarely earns the click that follows.
+
+## What is the signal?
+
+Searches about AI search visibility rose more than tenfold on Google Trends this quarter, and searches for the best SEO tool rose about 1,700%. In Singapore, searches on removing AI Overviews rose about 650%. Assistants and AI answers now sit between many readers and your site.
+
+## What do assistants look for?
+
+- **A direct answer:** one or two sentences that answer the question asked.
+
+- **Clear structure:** question-shaped headings and short sections.
+
+- **Specific facts:** names, numbers and dates that can be checked.
+
+- **Consistency:** claims that match what other trusted sources say.
+
+## Why does voice still matter?
+
+Because quotes travel with their wording. A distinctive line is more likely to be quoted as yours and to make a reader click through. Generic phrasing gets paraphrased and loses your name. We explain how to keep a voice in [why AI content sounds the same](https://gpt3.marketing/blog/why-ai-content-sounds-the-same/).
+
+> Write the answer a machine can quote and a person wants to keep reading.
+
+## What does a worked example look like?
+
+An illustrative software company rewrote its ten most important help articles to open with a two-sentence answer, added question headings and removed outdated product names. Within two months, assistants were quoting its answers for several category questions, and visitors from those answers converted better than average.
+
+## Where does this fit?
+
+Start with the questions your audience asks, as in [audience-grounded AI content](https://gpt3.marketing/blog/audience-grounded-ai-content/). Our sister brands [GPT5 Marketing](https://gpt5.marketing/) and [SNMRush](https://snmrush.com/) cover AI search and generative engine optimisation in more depth.
+
+## FAQ
+
+- **How do I get my content cited by AI assistants?** Answer questions directly, use clear headings, keep facts specific and current, and publish on a site with consistent, trustworthy information.
+- **Is writing for AI search different from SEO?** It builds on the same foundations, but puts more weight on direct answers, clear structure and consistency across sources.
+- **Should I write content only for AI assistants?** No. Content that is quoted still needs to persuade the person who clicks through, so voice and usefulness still matter.
+
+
+# The marketing engineer and the editor: who owns AI content quality?
+URL: https://gpt3.marketing/blog/marketing-engineer-and-the-editor/ · Published 2026-12-13
+
+The marketing engineer owns the system that produces AI content: data connections, prompts, templates, automations and checks. The editor owns what the content says: accuracy, voice, audience fit and the decision to publish. Quality falls through the gap when each assumes the other is checking. Write down who owns each check, and let the editor stop anything that is not good enough.
+
+## What is the signal?
+
+Searches about the marketing engineer job title rose more than tenfold on Google Trends this quarter. Teams are hiring people who build AI workflows. Few have decided how that role works with the people who judge the words.
+
+## What does each role own?
+
+- **Marketing engineer:** data sources, prompts and templates, automations, version control and technical checks.
+
+- **Editor:** facts and claims, voice, audience language, legal sensitivity and the final yes.
+
+- **Shared:** the review checklist, error logs and what to change when output drifts.
+
+## Where does quality fall through?
+
+When the engineer assumes the editor will catch factual errors in thousands of automated variants, and the editor assumes the system would not produce them. Volume makes that gap dangerous. We describe workable review loops in [human-edited content at scale](https://gpt3.marketing/blog/human-edited-content-at-scale/).
+
+> The engineer makes the machine reliable. The editor makes the words worth reading.
+
+## What does a worked example look like?
+
+An illustrative e-commerce team automated product descriptions for thousands of items. An outdated data field put an old size chart into hundreds of descriptions, and nobody owned the check. The team then wrote down owners: the engineer validated source data before each run, and the editor reviewed a sample from every batch with the power to stop it. Errors were caught before publishing from then on.
+
+## How should teams set it up?
+
+Name owners for each check, keep a shared log of errors and fixes, and give the editor a stop button. Keep prompts versioned as in [prompt library governance](https://gpt3.marketing/blog/prompt-library-governance/). Our sister agency [AgentC](https://agentc.marketing/) writes about the marketing engineer and the conductor of AI agents.
+
+## FAQ
+
+- **What is a marketing engineer?** A marketer who builds systems: connecting data, tools and AI so content, campaigns and reporting run with less manual work.
+- **Who is responsible for AI content quality?** The editor owns what is published; the marketing engineer owns the system that produces it. Each check should have a named owner.
+- **Do teams still need editors if they use AI?** Yes. AI increases volume, which makes editorial judgement on facts, voice and audience fit more important, not less.
 
 
 # What few-shot prompting in 2020 still teaches content teams

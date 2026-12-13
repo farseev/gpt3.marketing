@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://gpt3.marketing/): GPT3 Marketing is a generative-AI content consultancy est. 2020: brand voice systems, prompt libraries and human-edited content, grounded by SOMIN.
-- [Blog](https://gpt3.marketing/blog/): ten articles
+- [Blog](https://gpt3.marketing/blog/): twenty articles
 - [Brand guidelines](https://gpt3.marketing/brand/)
 
 ## Articles
+- [How to humanise AI content without pretending you did not use AI](https://gpt3.marketing/blog/how-to-humanise-ai-content/): Searches to humanise AI content rose about 200% this quarter. Why rewriting tools miss the point, what actually makes AI-assisted content read as human, and an editing routine that works.
+- [AI content detectors: what they catch, what they miss and why it matters less than you think](https://gpt3.marketing/blog/ai-content-detectors-explained/): Searches for AI content detectors rose about 60% this quarter. How detectors work, why they produce false positives and negatives, and what marketing teams should measure instead.
+- [How to use ChatGPT for marketing: seven jobs it does well and four to keep human](https://gpt3.marketing/blog/how-to-use-chatgpt-for-marketing/): Searches on how to use ChatGPT for marketing rose about 80% this quarter. Seven marketing jobs where a chat assistant saves real time, four where it should not be trusted alone, and how to brief it.
+- [Why audiences are pushing back on AI content, and what brands should do](https://gpt3.marketing/blog/audiences-pushing-back-on-ai-content/): Searches on how to remove AI content from Instagram rose about 700% this quarter. Why audiences are tiring of generic AI content, what they still welcome, and how brands can stay on the right side of the line.
+- [AI-written email copy: keeping newsletters human in 2027](https://gpt3.marketing/blog/ai-email-copy-that-sounds-human/): Searches for email marketing trends rose about 250% this quarter, and 'what is EDM' was a breakout search in Singapore. How to use AI in email without every newsletter sounding like a template.
+- [Prompt templates for marketers: briefs, not magic words](https://gpt3.marketing/blog/prompt-templates-for-marketers/): Searches on how to use ChatGPT for marketing rose about 80% this quarter. Why prompt templates work when they are really briefs, five templates marketing teams can adapt, and how to keep them current.
+- [AI disclosure for brands: when and how to say you used AI](https://gpt3.marketing/blog/ai-content-disclosure-for-brands/): As audiences push back on AI content, more brands are asking when to disclose AI use. A practical guide to what to label, what platforms require, and how to say it without sounding defensive.
+- [Content trends for 2027: what generative AI changed in a year](https://gpt3.marketing/blog/content-trends-2027/): Searches for new trends in digital marketing rise every December, up about 180% this year. Five content shifts generative AI drove in 2026, and what content teams should plan for in 2027.
+- [Writing for AI search: content that assistants quote](https://gpt3.marketing/blog/writing-for-ai-search/): Searches about AI search visibility rose more than tenfold this quarter. How AI assistants choose what to quote, how to structure content they can use, and why voice still matters when the reader is a machine first.
+- [The marketing engineer and the editor: who owns AI content quality?](https://gpt3.marketing/blog/marketing-engineer-and-the-editor/): Searches about the marketing engineer job title rose more than tenfold this quarter. How the new technical role and the editor divide responsibility for AI content, and where quality falls through the gaps.
 - [What few-shot prompting in 2020 still teaches content teams](https://gpt3.marketing/blog/few-shot-prompting-lessons-2020/): GPT-3 forced writers to teach by example. Those few-shot habits remain the best defence against generic AI content in 2026.
 - [Why AI content all sounds the same, and how to escape it](https://gpt3.marketing/blog/why-ai-content-sounds-the-same/): Generic AI copy comes from averaged inputs, not bad models. How to diagnose sameness and rebuild a voice your audience recognises.
 - [How to build a brand voice system that AI can follow](https://gpt3.marketing/blog/brand-voice-system-for-ai/): A brand voice system for the AI era: principles, vocabulary, examples and model-ready instructions your writers and models both use.
@@ -34,22 +44,22 @@
 
 ## Other languages
 
-- [简体中文](https://gpt3.marketing/zh-hans/) · [blog](https://gpt3.marketing/zh-hans/blog/) (10 articles translated)
-- [繁體中文](https://gpt3.marketing/zh-hant/) · [blog](https://gpt3.marketing/zh-hant/blog/) (10 articles translated)
-- [日本語](https://gpt3.marketing/ja/) · [blog](https://gpt3.marketing/ja/blog/) (10 articles translated)
-- [한국어](https://gpt3.marketing/ko/) · [blog](https://gpt3.marketing/ko/blog/) (10 articles translated)
-- [ไทย](https://gpt3.marketing/th/) · [blog](https://gpt3.marketing/th/blog/) (10 articles translated)
-- [Tiếng Việt](https://gpt3.marketing/vi/) · [blog](https://gpt3.marketing/vi/blog/) (10 articles translated)
-- [Bahasa Indonesia](https://gpt3.marketing/id/) · [blog](https://gpt3.marketing/id/blog/) (10 articles translated)
-- [Bahasa Melayu](https://gpt3.marketing/ms/) · [blog](https://gpt3.marketing/ms/blog/) (10 articles translated)
-- [हिन्दी](https://gpt3.marketing/hi/) · [blog](https://gpt3.marketing/hi/blog/) (10 articles translated)
-- [Filipino](https://gpt3.marketing/fil/) · [blog](https://gpt3.marketing/fil/blog/) (10 articles translated)
-- [Español](https://gpt3.marketing/es/) · [blog](https://gpt3.marketing/es/blog/) (10 articles translated)
-- [Français](https://gpt3.marketing/fr/) · [blog](https://gpt3.marketing/fr/blog/) (10 articles translated)
-- [Deutsch](https://gpt3.marketing/de/) · [blog](https://gpt3.marketing/de/blog/) (10 articles translated)
-- [Português](https://gpt3.marketing/pt/) · [blog](https://gpt3.marketing/pt/blog/) (10 articles translated)
-- [العربية](https://gpt3.marketing/ar/) · [blog](https://gpt3.marketing/ar/blog/) (10 articles translated)
-- [Русский](https://gpt3.marketing/ru/) · [blog](https://gpt3.marketing/ru/blog/) (10 articles translated)
+- [简体中文](https://gpt3.marketing/zh-hans/) · [blog](https://gpt3.marketing/zh-hans/blog/) (20 articles translated)
+- [繁體中文](https://gpt3.marketing/zh-hant/) · [blog](https://gpt3.marketing/zh-hant/blog/) (20 articles translated)
+- [日本語](https://gpt3.marketing/ja/) · [blog](https://gpt3.marketing/ja/blog/) (20 articles translated)
+- [한국어](https://gpt3.marketing/ko/) · [blog](https://gpt3.marketing/ko/blog/) (20 articles translated)
+- [ไทย](https://gpt3.marketing/th/) · [blog](https://gpt3.marketing/th/blog/) (20 articles translated)
+- [Tiếng Việt](https://gpt3.marketing/vi/) · [blog](https://gpt3.marketing/vi/blog/) (20 articles translated)
+- [Bahasa Indonesia](https://gpt3.marketing/id/) · [blog](https://gpt3.marketing/id/blog/) (20 articles translated)
+- [Bahasa Melayu](https://gpt3.marketing/ms/) · [blog](https://gpt3.marketing/ms/blog/) (20 articles translated)
+- [हिन्दी](https://gpt3.marketing/hi/) · [blog](https://gpt3.marketing/hi/blog/) (20 articles translated)
+- [Filipino](https://gpt3.marketing/fil/) · [blog](https://gpt3.marketing/fil/blog/) (20 articles translated)
+- [Español](https://gpt3.marketing/es/) · [blog](https://gpt3.marketing/es/blog/) (20 articles translated)
+- [Français](https://gpt3.marketing/fr/) · [blog](https://gpt3.marketing/fr/blog/) (20 articles translated)
+- [Deutsch](https://gpt3.marketing/de/) · [blog](https://gpt3.marketing/de/blog/) (20 articles translated)
+- [Português](https://gpt3.marketing/pt/) · [blog](https://gpt3.marketing/pt/blog/) (20 articles translated)
+- [العربية](https://gpt3.marketing/ar/) · [blog](https://gpt3.marketing/ar/blog/) (20 articles translated)
+- [Русский](https://gpt3.marketing/ru/) · [blog](https://gpt3.marketing/ru/blog/) (20 articles translated)
 
 ## FAQ
 - **What is GPT3 Marketing?** GPT3 Marketing is a generative-AI content consultancy established in 2020, when OpenAI opened its GPT-3 API. We build brand voice systems, prompt libraries and human-edited content workflows. Our technology partner, SOMIN, grounds that work in real audience conversations so AI-assisted content stays distinctive rather than generic.
